@@ -493,5 +493,15 @@
     "report": "reports/2026-11-30-am.md",
     "ai": false,
     "sent_at": "2026-11-30T09:37:32+08:00"
+  },
+  "2026-11-30-pm": {
+    "status": "sending",
+    "label": "晚报",
+    "planned_at": "2026-11-30T20:00:00+08:00",
+    "generated_at": "2026-11-30T20:15:52+08:00",
+    "news_count": 20,
+    "kind": "news",
+    "report": "reports/2026-11-30-pm.md",
+    "ai": false
   }
 }
