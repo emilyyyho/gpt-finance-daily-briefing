@@ -1008,8 +1008,9 @@
       },
       {
         "text": "\n本期 20 条；数量不足如实展示，不以旧闻补足。\n",
-        "status": "sending",
-        "attempts": 1
+        "status": "sent",
+        "attempts": 1,
+        "acknowledged_at": "2026-12-11T12:43:43+08:00"
       }
     ]
   }
