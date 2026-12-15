@@ -451,13 +451,14 @@
     "sent_at": "2026-12-14T11:43:33+08:00"
   },
   "2026-12-15-am": {
-    "status": "sending",
+    "status": "sent",
     "label": "早报",
     "planned_at": "2026-12-15T08:00:00+08:00",
     "generated_at": "2026-12-15T15:01:13+08:00",
     "news_count": 20,
     "kind": "news",
     "report": "reports/2026-12-15-am.md",
-    "ai": false
+    "ai": false,
+    "sent_at": "2026-12-15T15:01:24+08:00"
   }
 }
