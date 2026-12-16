@@ -1,26 +1,4 @@
 {
-  "2026-11-16-am": {
-    "status": "sent",
-    "label": "早报",
-    "planned_at": "2026-11-16T08:00:00+08:00",
-    "generated_at": "2026-11-16T11:04:21+08:00",
-    "news_count": 20,
-    "kind": "news",
-    "report": "reports/2026-11-16-am.md",
-    "ai": false,
-    "sent_at": "2026-11-16T11:04:30+08:00"
-  },
-  "2026-11-16-pm": {
-    "status": "sent",
-    "label": "晚报",
-    "planned_at": "2026-11-16T20:00:00+08:00",
-    "generated_at": "2026-11-16T20:01:04+08:00",
-    "news_count": 20,
-    "kind": "news",
-    "report": "reports/2026-11-16-pm.md",
-    "ai": false,
-    "sent_at": "2026-11-16T20:01:14+08:00"
-  },
   "2026-11-17-am": {
     "status": "sent",
     "label": "早报",
@@ -460,5 +438,15 @@
     "report": "reports/2026-12-15-am.md",
     "ai": false,
     "sent_at": "2026-12-15T15:01:24+08:00"
+  },
+  "2026-12-16-am": {
+    "status": "sending",
+    "label": "早报",
+    "planned_at": "2026-12-16T08:00:00+08:00",
+    "generated_at": "2026-12-16T11:09:56+08:00",
+    "news_count": 20,
+    "kind": "news",
+    "report": "reports/2026-12-16-am.md",
+    "ai": false
   }
 }
