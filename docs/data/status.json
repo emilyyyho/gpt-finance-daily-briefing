@@ -427,5 +427,15 @@
     "report": "reports/2026-12-18-pm.md",
     "ai": false,
     "sent_at": "2026-12-18T22:22:05+08:00"
+  },
+  "2026-12-19-am": {
+    "status": "sending",
+    "label": "早报",
+    "planned_at": "2026-12-19T08:00:00+08:00",
+    "generated_at": "2026-12-19T10:37:41+08:00",
+    "news_count": 20,
+    "kind": "news",
+    "report": "reports/2026-12-19-am.md",
+    "ai": false
   }
 }
