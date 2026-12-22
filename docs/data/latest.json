@@ -1,317 +1,1107 @@
 {
-  "generated_at": "2026-12-22T05:00:38+08:00",
+  "generated_at": "2026-12-22T10:22:51+08:00",
   "window_hours": 24,
   "refresh_minutes": 30,
   "news": [
     {
-      "id": "6305e835d8f22525",
-      "title": "OpenAI将在Daybreak中推出两款模型GPT-6.2 Cyber和Cyber-Critical",
-      "url": "https://www.cls.cn/detail/2568310",
-      "source": "财联社",
-      "category": "中国财经",
-      "published_at": "2026-12-22T04:43:51+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": ""
-    },
-    {
-      "id": "0614be481984b665",
-      "title": "美堪萨斯州宣布进入灾难紧急状态 应对州劳工部遭网络攻击",
-      "url": "https://www.cls.cn/detail/2568309",
-      "source": "财联社",
-      "category": "中国财经",
-      "published_at": "2026-12-22T04:42:11+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": ""
-    },
-    {
-      "id": "32f24297425e6d9a",
-      "title": "伊朗国家安全与外交政策委员会：尚未介入德黑兰省汽车爆炸事件",
-      "url": "https://wallstreetcn.com/livenews/3218684",
-      "source": "华尔街见闻",
-      "category": "世界要闻",
-      "published_at": "2026-12-22T04:41:27+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": ""
-    },
-    {
-      "id": "8f938525d8b1ab1a",
-      "title": "新思科技（SNPS）跌幅扩大，Autodesk跌3%，此前Anthropic发布两款AI模型的最新版本。",
-      "url": "https://wallstreetcn.com/livenews/3218682",
+      "id": "065af521123bc765",
+      "title": "【月之暗面发布首个Flash模型Kimi K3.2 Flash】月之暗面发文称，这是我们第一次尝试做Flash模型，努力在速度、成本和性能三者之间达到更好的平衡。Kimi K3.2 Flash 拥有 100 万 tokens 上下文，原生支持图片和视频输入。基准测试显示，K3.2 Flash 在代码、推理和 Agent 任务上均有不错的表现。不过，在 Kimi 模型家族中，K3.1 Pro 在更难的任务上仍然更强。与其他前沿模型相比，K3.2 Flash 的能力也有明显差距。",
+      "url": "https://wallstreetcn.com/livenews/3218780",
       "source": "华尔街见闻",
       "category": "中国财经",
-      "published_at": "2026-12-22T04:40:13+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
+      "published_at": "2026-12-22T10:20:05+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
       "summary": ""
     },
     {
-      "id": "5a8dc0907e30db68",
-      "title": "独联体国家元首非正式会晤在圣彼得堡举行",
-      "url": "https://www.cls.cn/detail/2568308",
-      "source": "财联社",
-      "category": "中国财经",
-      "published_at": "2026-12-22T04:39:55+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": ""
-    },
-    {
-      "id": "2772bf65521951d4",
-      "title": "苏丹东部一金矿坍塌致35人死亡",
-      "url": "https://wallstreetcn.com/livenews/3218680",
-      "source": "华尔街见闻",
-      "category": "中国财经",
-      "published_at": "2026-12-22T04:36:24+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": ""
-    },
-    {
-      "id": "3f893e3204965f54",
-      "title": "苏丹西南部无人机袭击死亡人数升至43人",
-      "url": "https://wallstreetcn.com/livenews/3218679",
-      "source": "华尔街见闻",
-      "category": "中国财经",
-      "published_at": "2026-12-22T04:34:55+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": ""
-    },
-    {
-      "id": "c7a8eb99083e2154",
-      "title": "格陵兰岛官员：曾担心被美国绑架而制定应急预案",
-      "url": "https://wallstreetcn.com/livenews/3218678",
-      "source": "华尔街见闻",
-      "category": "世界要闻",
-      "published_at": "2026-12-22T04:34:11+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": ""
-    },
-    {
-      "id": "6991552957427435",
-      "title": "OpenAI在Daybreak中推出GPT-6.2 Cyber及Cyber-Critical模型。 将Daybreak Blue计划扩展至更多个人和组织，用于GPT-6 Astra和GPT-6.1 Sol的测试。 GPT‑6.2 Cyber的设计用途是协助开展合规授权的攻击性测试，这类任务通常是GPT‑6.3 Astra会拒绝执行的。 计划通过“Daybreak for Cryptography”试点项目，逐步扩大可信访问范围。",
-      "url": "https://wallstreetcn.com/livenews/3218677",
-      "source": "华尔街见闻",
-      "category": "中国财经",
-      "published_at": "2026-12-22T04:33:12+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": ""
-    },
-    {
-      "id": "f8211f15f0de0604",
-      "title": "伊朗驻巴士拉总领事：三名伊公民在伊拉克南部车辆爆炸中死亡",
-      "url": "https://wallstreetcn.com/livenews/3218673",
-      "source": "华尔街见闻",
-      "category": "世界要闻",
-      "published_at": "2026-12-22T04:25:59+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": ""
-    },
-    {
-      "id": "92c7f13896f48d7b",
-      "title": "或带动200亿元投资！广州给新型储能站点接入电网“超级大脑”",
-      "url": "https://wallstreetcn.com/livenews/3218672",
-      "source": "华尔街见闻",
-      "category": "中国财经",
-      "published_at": "2026-12-22T04:23:10+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": ""
-    },
-    {
-      "id": "eb4bdfd1c22e0b69",
-      "title": "关键经济数据公布前拉美货币走高",
-      "url": "https://wallstreetcn.com/livenews/3218671",
-      "source": "华尔街见闻",
-      "category": "中国财经",
-      "published_at": "2026-12-22T04:22:47+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": ""
-    },
-    {
-      "id": "ddfdecd6d3f90874",
-      "title": "Meta推出Muse Network",
-      "url": "https://www.cls.cn/detail/2568307",
-      "source": "财联社",
-      "category": "中国财经",
-      "published_at": "2026-12-22T04:22:28+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": ""
-    },
-    {
-      "id": "8ed81b8a27d9eee8",
-      "title": "财联社12月22日电，SpaceX称星舰第16次试飞计划于北京时间12月22日凌晨5:00开启发射窗口，持续75分钟，预计于5:10起飞。",
-      "url": "https://www.cls.cn/detail/2568306",
-      "source": "财联社",
-      "category": "中国财经",
-      "published_at": "2026-12-22T04:20:55+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": ""
-    },
-    {
-      "id": "12ff5e253702996e",
-      "title": "SpaceX：星舰第16次试飞计划于北京时间12月22日凌晨5时开启发射窗口",
-      "url": "https://wallstreetcn.com/livenews/3218670",
-      "source": "华尔街见闻",
-      "category": "中国财经",
-      "published_at": "2026-12-22T04:19:55+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": ""
-    },
-    {
-      "id": "4b938b8c7f65355e",
-      "title": "伊拉克总理下令展开调查，以查明袭击的具体情况并确定责任方。",
-      "url": "https://wallstreetcn.com/livenews/3218669",
-      "source": "华尔街见闻",
-      "category": "中国财经",
-      "published_at": "2026-12-22T04:19:45+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": ""
-    },
-    {
-      "id": "0037f03878559648",
-      "title": "美债收益率普遍涨约4个基点",
-      "url": "https://wallstreetcn.com/livenews/3218668",
-      "source": "华尔街见闻",
-      "category": "世界要闻",
-      "published_at": "2026-12-22T04:19:28+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": ""
-    },
-    {
-      "id": "a1a5406a8df83023",
-      "title": "黎巴嫩总理：贝鲁特港口爆炸案追责不应有例外",
-      "url": "https://wallstreetcn.com/livenews/3218667",
-      "source": "华尔街见闻",
-      "category": "中国财经",
-      "published_at": "2026-12-22T04:19:03+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": ""
-    },
-    {
-      "id": "aa4484a50c5f4f3c",
-      "title": "彭博美元指数跌0.3%",
-      "url": "https://wallstreetcn.com/livenews/3218666",
-      "source": "华尔街见闻",
-      "category": "世界要闻",
-      "published_at": "2026-12-22T04:13:19+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": ""
-    },
-    {
-      "id": "508ed78901972878",
-      "title": "美元指数21日下跌",
-      "url": "https://www.cls.cn/detail/2568305",
+      "id": "93bd43b0970e993d",
+      "title": "美众议院通过涉芯片出口管制法案 欧盟官员发声称“遗憾”",
+      "url": "https://www.cls.cn/detail/2568510",
       "source": "财联社",
       "category": "世界要闻",
-      "published_at": "2026-12-22T04:12:49+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
+      "published_at": "2026-12-22T10:17:11+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
       "summary": ""
     },
     {
-      "id": "76d1996fb147f106",
-      "title": "芝加哥大豆期货涨超1.8%，豆粕涨超2.7%，玉米涨约1.6%",
-      "url": "https://wallstreetcn.com/livenews/3218665",
-      "source": "华尔街见闻",
-      "category": "中国财经",
-      "published_at": "2026-12-22T04:11:18+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": ""
-    },
-    {
-      "id": "3de8cef49b89f2a7",
-      "title": "我国成功发射微厘空间低轨卫星系统07组01星02星",
-      "url": "https://www.cls.cn/detail/2568304",
+      "id": "cd23cabf7d1149e1",
+      "title": "稀土永磁概念异动拉升 英洛华触及涨停",
+      "url": "https://www.cls.cn/detail/2568504",
       "source": "财联社",
       "category": "中国财经",
-      "published_at": "2026-12-22T03:51:45+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
+      "published_at": "2026-12-22T10:15:03+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
       "summary": ""
     },
     {
-      "id": "a5432a745985fe93",
-      "title": "Anthropic推出Claude Opus 5.6和Sonnet 5.6",
-      "url": "https://www.cls.cn/detail/2568302",
+      "id": "98726e84ff8a382e",
+      "title": "增长新引擎 转型如何蓄动能",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752741.shtml",
+      "source": "中新网财经",
+      "category": "中国财经",
+      "published_at": "2026-12-22T10:13:20+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": "新华述评｜增长新引擎 转型如何蓄动能"
+    },
+    {
+      "id": "e36d95906cc8807a",
+      "title": "月之暗面发布Kimi K3.2 Flash",
+      "url": "https://www.cls.cn/detail/2568503",
       "source": "财联社",
       "category": "中国财经",
-      "published_at": "2026-12-22T03:38:11+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
+      "published_at": "2026-12-22T10:11:55+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
       "summary": ""
     },
     {
-      "id": "97cbce7271432a8a",
-      "title": "美国银行警告2027年CREFC大会前市场充满不确定性",
-      "url": "https://wallstreetcn.com/livenews/3218661",
-      "source": "华尔街见闻",
-      "category": "世界要闻",
-      "published_at": "2026-12-22T03:36:03+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": ""
-    },
-    {
-      "id": "31ed671566b189cf",
-      "title": "财联社12月22日电，WTI原油期货结算价为每桶81.94美元，上涨0.69美元，涨幅0.85%。",
-      "url": "https://www.cls.cn/detail/2568301",
-      "source": "财联社",
-      "category": "世界要闻",
-      "published_at": "2026-12-22T03:33:47+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": ""
-    },
-    {
-      "id": "1fbe5a62f5d77315",
-      "title": "WTI 1月原油期货收涨0.69美元，涨幅0.85%，报81.94美元/桶。 布伦特2月原油期货收涨0.59美元，涨幅0.66%，报90.61美元/桶。 NYMEX 1月天然气期货收报3.4990美元/百万英热单位。 NYMEX 1月汽油期货收报2.4704美元/加仑，NYMEX 1月取暖油期货收报3.3242美元/加仑。",
-      "url": "https://wallstreetcn.com/livenews/3218660",
-      "source": "华尔街见闻",
-      "category": "世界要闻",
-      "published_at": "2026-12-22T03:30:59+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": ""
-    },
-    {
-      "id": "e5f27c4074c21102",
-      "title": "Anthropic发布Opus模型与Sonnet模型的新版本",
-      "url": "https://wallstreetcn.com/livenews/3218659",
-      "source": "华尔街见闻",
-      "category": "中国财经",
-      "published_at": "2026-12-22T03:30:43+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": ""
-    },
-    {
-      "id": "bf8b8b1db6d5ed27",
-      "title": "摩根士丹利的威尔逊称标普500强劲上涨的道路已经清晰‌",
-      "url": "https://www.cls.cn/detail/2568299",
+      "id": "222b06d279b34a78",
+      "title": "江苏：1—11月全省社会消费品零售总额42881.8亿元，同比增长0.7%",
+      "url": "https://www.cls.cn/detail/2568501",
       "source": "财联社",
       "category": "中国财经",
-      "published_at": "2026-12-22T03:25:08+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
+      "published_at": "2026-12-22T10:11:32+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
       "summary": ""
     },
     {
-      "id": "371db3704d49f6d4",
-      "title": "大摩：标普500指数强劲反弹之路已畅通无阻",
-      "url": "https://wallstreetcn.com/livenews/3218658",
+      "id": "ca07c0d21a15419f",
+      "title": "江苏：1—11月全省固定资产投资同比下降16.9%",
+      "url": "https://www.cls.cn/detail/2568500",
+      "source": "财联社",
+      "category": "中国财经",
+      "published_at": "2026-12-22T10:11:09+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "b27e7f0ee27ef3a2",
+      "title": "江苏：1—11月全省规模以上工业增加值同比增长6.7%",
+      "url": "https://www.cls.cn/detail/2568498",
+      "source": "财联社",
+      "category": "中国财经",
+      "published_at": "2026-12-22T10:10:36+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "83e91640b4956ee9",
+      "title": "AI短剧浪潮下影视产业园如何转型",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752747.shtml",
+      "source": "中新网财经",
+      "category": "中国财经",
+      "published_at": "2026-12-22T10:10:10+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": "AI渗透冲击真人实景拍摄量 同时催生新岗位与新商业模式"
+    },
+    {
+      "id": "bf3e8d09a6e8a7ed",
+      "title": "食品饮料板块震荡走高 来伊份2连板",
+      "url": "https://www.cls.cn/detail/2568491",
+      "source": "财联社",
+      "category": "中国财经",
+      "published_at": "2026-12-22T10:09:07+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "6ba021c05dc50727",
+      "title": "工业挑大梁、扩内需促投资：广东明确2027年经济工作重点",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752723.shtml",
+      "source": "中新网财经",
+      "category": "中国财经",
+      "published_at": "2026-12-22T10:06:54+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": "中新网广州12月22日电 (记者 程景伟)2027年广东经济工作怎么干？中共广东省委十三届十次全会暨省委经济工作会议21日在广州召开，对明年经济工作作出具体部署。从会议释放的信号看，广东将加力稳就业、稳企业、稳市场、稳预期，推动经济持续向新向优向好发展。"
+    },
+    {
+      "id": "c4696a1c464d3be1",
+      "title": "伊朗称霍尔木兹海峡局势将升级",
+      "url": "https://www.cls.cn/detail/2568494",
+      "source": "财联社",
+      "category": "世界要闻",
+      "published_at": "2026-12-22T10:06:48+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "a5548fd1335204da",
+      "title": "财联社12月22日电，菲律宾股指上涨1%，报5584.46点。",
+      "url": "https://www.cls.cn/detail/2568492",
+      "source": "财联社",
+      "category": "中国财经",
+      "published_at": "2026-12-22T10:05:43+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "aa3a8979db08f9e2",
+      "title": "食品饮料板块异动拉升，来伊份、良品铺子双双涨停，元祖股份、桂发祥、东鹏饮料、三只松鼠、好想你跟涨。",
+      "url": "https://wallstreetcn.com/livenews/3218775",
       "source": "华尔街见闻",
       "category": "中国财经",
-      "published_at": "2026-12-22T03:23:29+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
+      "published_at": "2026-12-22T10:04:54+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
       "summary": ""
     },
     {
-      "id": "13defbff3504aac8",
-      "title": "GQG在遭遇410亿美元资金外流后，仍对AI保持看涨",
-      "url": "https://wallstreetcn.com/livenews/3218657",
+      "id": "58b2378e5f2d4c85",
+      "title": "网信部门从严整治短视频虚假人设乱象",
+      "url": "https://wallstreetcn.com/livenews/3218773",
+      "source": "华尔街见闻",
+      "category": "中国财经",
+      "published_at": "2026-12-22T10:04:52+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "09fff595ccd72239",
+      "title": "开盘半小时两市缩量超30亿 预计全天成交超1.3万亿",
+      "url": "https://www.cls.cn/detail/2568487",
+      "source": "财联社",
+      "category": "中国财经",
+      "published_at": "2026-12-22T10:03:00+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "f1674c0c284601ea",
+      "title": "美国务院批准近135亿美元对沙特、加拿大和英国军售",
+      "url": "https://www.cls.cn/detail/2568488",
+      "source": "财联社",
+      "category": "中国财经",
+      "published_at": "2026-12-22T10:02:59+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "02112416a407c224",
+      "title": "陕西检察机关依法对新疆生产建设兵团原党委常委、副司令员李旭涉嫌受贿案提起公诉",
+      "url": "https://www.cls.cn/detail/2568484",
+      "source": "财联社",
+      "category": "中国财经",
+      "published_at": "2026-12-22T10:01:01+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "0ac77fb3fbe40c64",
+      "title": "海南自贸概念局部回暖 双成药业3天2板",
+      "url": "https://www.cls.cn/detail/2568482",
+      "source": "财联社",
+      "category": "中国财经",
+      "published_at": "2026-12-22T10:00:37+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "56351ecd49cbadfd",
+      "title": "澳大利亚银行和养老金机构加班应对网络黑客攻击浪潮",
+      "url": "https://flash.jin10.com/detail/20261222100034993800",
+      "source": "金十数据",
+      "category": "中国财经",
+      "published_at": "2026-12-22T10:00:34+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "af84719269bb1f3c",
+      "title": "动能向新结构向优 浙江加快建设全球先进制造业基地",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752721.shtml",
+      "source": "中新网财经",
+      "category": "中国财经",
+      "published_at": "2026-12-22T09:59:37+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": "中新网杭州12月22日电(蓝伊旎)12月21日，浙江省先进制造业大会在杭州召开，会上介绍了该省制造业发展情况。据悉，浙江深入实施“415X”先进制造业集群培育工程，积极推进制造业规模、质量、效益稳步提升，预计今年制造业增加值突破3万亿元、制造业投资突破8000亿元。"
+    },
+    {
+      "id": "9851c84ef49e1ae2",
+      "title": "“十五五”开局良好 广东指明“六个加力”方向",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752727.shtml",
+      "source": "中新网财经",
+      "category": "中国财经",
+      "published_at": "2026-12-22T09:58:59+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": "中新网广州12月22日电 (记者 程景伟)中共广东省委十三届十次全会暨省委经济工作会议21日在广州召开。如何做好2027年广东工作？会议围绕着力推动高质量发展指明“六个加力”方向。"
+    },
+    {
+      "id": "eb7d3c423a30044d",
+      "title": "金正恩：朝鲜进入应对最新威胁的战备态势",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752737.shtml",
+      "source": "中新网国际",
+      "category": "世界要闻",
+      "published_at": "2026-12-22T09:57:33+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": "中新网12月22日电 据朝中社22日报道，朝鲜劳动党总书记、国务委员长金正恩在发表讲话时表示，朝鲜的武力构成已发生变化，新部队列装新型武器系统，进入应对最新威胁的战备态势。"
+    },
+    {
+      "id": "116fb85deac09c2e",
+      "title": "今年前11个月 浦东新区进出口总值首次突破3万亿元",
+      "url": "https://flash.jin10.com/detail/20261222095531700800",
+      "source": "金十数据",
+      "category": "中国财经",
+      "published_at": "2026-12-22T09:55:31+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "1df42bee578057d8",
+      "title": "追觅紧急寻找融资，与京东已深入接触",
+      "url": "https://flash.jin10.com/detail/20261222095530358800",
+      "source": "金十数据",
+      "category": "中国财经",
+      "published_at": "2026-12-22T09:55:30+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "8d75e4cc9a8dbb7e",
+      "title": "“努力稳住房地产市场” 和你我关系几何？",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752734.shtml",
+      "source": "中新网财经",
+      "category": "中国财经",
+      "published_at": "2026-12-22T09:54:27+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": "结合国家统计局和住房城乡建设部最新数据，前11个月，我国新房和二手房的交易总量基本稳定，一线城市新房和二手房交易总量同比增长5%。二手房交易占比持续超过新房成为今年房地产市场最突出的特点，网签面积近7.5亿平方米，同比增长11.7%；重点城市二手房挂牌量持续下降，价格趋于稳定，存量时期特征不断凸显。"
+    },
+    {
+      "id": "a726357c0606bef2",
+      "title": "期货热点追踪",
+      "url": "https://flash.jin10.com/detail/20261222095421098800",
+      "source": "金十数据",
+      "category": "中国财经",
+      "published_at": "2026-12-22T09:54:21+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "e4ae3dd438e7374a",
+      "title": "特朗普会见以色列新总理，双方各有盘算！伊朗战争、加沙和平与沙以关系成焦点",
+      "url": "https://flash.jin10.com/detail/20261222095205010800",
+      "source": "金十数据",
+      "category": "世界要闻",
+      "published_at": "2026-12-22T09:52:05+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "6e3f00580455c71c",
+      "title": "金十图示：2026年12月22日（周二）亚盘市场行情",
+      "url": "https://flash.jin10.com/detail/20261222095151709800",
+      "source": "金十数据",
+      "category": "中国财经",
+      "published_at": "2026-12-22T09:51:51+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "18b7610cea566a82",
+      "title": "金十图示：2026年12月22日（周二）中国工商银行账户贵金属行情",
+      "url": "https://flash.jin10.com/detail/20261222095023815800",
+      "source": "金十数据",
+      "category": "中国财经",
+      "published_at": "2026-12-22T09:50:23+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "9930b2da17b8e41a",
+      "title": "小鹏Robotaxi正式面向公众开放",
+      "url": "https://wallstreetcn.com/livenews/3218769",
+      "source": "华尔街见闻",
+      "category": "中国财经",
+      "published_at": "2026-12-22T09:49:18+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "d737e9df1115d950",
+      "title": "原油ETF",
+      "url": "https://flash.jin10.com/detail/20261222094804588800",
+      "source": "金十数据",
+      "category": "中国财经",
+      "published_at": "2026-12-22T09:48:04+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "e1e396fd8818a26d",
+      "title": "韩国明年将推进三大超级项目，聚焦半导体、物理AI和AI数据中心",
+      "url": "https://flash.jin10.com/detail/20261222094704735800",
+      "source": "金十数据",
+      "category": "世界要闻",
+      "published_at": "2026-12-22T09:47:04+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "ae96c70d0c06b467",
+      "title": "港股物理AI股走强，海清智元(01392.HK)涨10.94%，一微科技(02065.HK)涨9.95%，欢创科技(06802.HK)涨4.96%，仙工智能(06106.HK)涨4.95%，卧安机器人(06600.HK)涨2.46%。",
+      "url": "https://flash.jin10.com/detail/20261222094339747800",
+      "source": "金十数据",
+      "category": "中国财经",
+      "published_at": "2026-12-22T09:43:39+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "e9b319e4369d0397",
+      "title": "何小鹏：小鹏Robotaxi正式面向公众开放",
+      "url": "https://flash.jin10.com/detail/20261222094318022800",
+      "source": "金十数据",
+      "category": "中国财经",
+      "published_at": "2026-12-22T09:43:18+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "623d657ff734ddc7",
+      "title": "半导体材料板块异动拉升 中晶科技直线涨停",
+      "url": "https://www.cls.cn/detail/2568465",
+      "source": "财联社",
+      "category": "中国财经",
+      "published_at": "2026-12-22T09:43:06+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "5c621eb78da4a9ff",
+      "title": "港股生物医药股走强 润迈德涨超5%",
+      "url": "https://www.cls.cn/detail/2568471",
+      "source": "财联社",
+      "category": "中国财经",
+      "published_at": "2026-12-22T09:42:58+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "4ba1753d5f23c0e0",
+      "title": "12月22日人民币对美元中间价报6.7060 上调23个基点",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752711.shtml",
+      "source": "中新网财经",
+      "category": "中国财经",
+      "published_at": "2026-12-22T09:41:48+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": "中新网12月22日电 据中国外汇交易中心网站消息，中国人民银行授权中国外汇交易中心公布，2026年12月22日银行间外汇市场人民币汇率中间价为：1美元对人民币6.7060元，上调23个基点。"
+    },
+    {
+      "id": "eabce23a52185dc0",
+      "title": "韩国财政部：随时准备采取稳市场措施，将评估如何完善股票交易限制机制",
+      "url": "https://flash.jin10.com/detail/20261222094145245800",
+      "source": "金十数据",
+      "category": "世界要闻",
+      "published_at": "2026-12-22T09:41:45+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "6cdd31412795cc68",
+      "title": "港股物理AI股走强 海清智元涨超10%",
+      "url": "https://www.cls.cn/detail/2568467",
+      "source": "财联社",
+      "category": "中国财经",
+      "published_at": "2026-12-22T09:41:18+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "b38be6bbe52bb4e4",
+      "title": "创新药概念震荡拉升 石药景峰涨停",
+      "url": "https://www.cls.cn/detail/2568468",
+      "source": "财联社",
+      "category": "中国财经",
+      "published_at": "2026-12-22T09:41:12+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "8742b9e2bbe3a5f9",
+      "title": "创新药、CRO概念表现活跃，石药景峰直线涨停，百诚医药、义翘神州涨超7%，皓元医药、近岸蛋白、哈三联、海翔药业跟涨。",
+      "url": "https://wallstreetcn.com/livenews/3218767",
+      "source": "华尔街见闻",
+      "category": "中国财经",
+      "published_at": "2026-12-22T09:39:56+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "2e2b858ea1cf7204",
+      "title": "A股半导体材料板块盘初拉升，中晶科技涨停，立昂微、臻宝科技、西安奕材、华海诚科、上海合晶跟涨。",
+      "url": "https://flash.jin10.com/detail/20261222093944483800",
+      "source": "金十数据",
+      "category": "中国财经",
+      "published_at": "2026-12-22T09:39:44+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "e57a49567297e38e",
+      "title": "优必选与西门子进行实时运动控制与结构载荷分析的多领域联合仿真",
+      "url": "https://flash.jin10.com/detail/20261222093934917800",
+      "source": "金十数据",
+      "category": "中国财经",
+      "published_at": "2026-12-22T09:39:34+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "1ec4751c79e84d37",
+      "title": "A股三大股指悉数翻红，创业板指涨0.28%，深证成指涨0.15%，沪指涨0.06%。",
+      "url": "https://flash.jin10.com/detail/20261222093930854800",
+      "source": "金十数据",
+      "category": "中国财经",
+      "published_at": "2026-12-22T09:39:30+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "ce306d8c8b128043",
+      "title": "受AI芯片热潮推动，韩国大幅上调明年经济增长预期，将把经济政策重点转向解决贫富差距",
+      "url": "https://flash.jin10.com/detail/20261222093923392800",
+      "source": "金十数据",
+      "category": "世界要闻",
+      "published_at": "2026-12-22T09:39:23+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "06b4886b224d23d7",
+      "title": "创业板指翻红，现涨0.18%，成分股中，长盈精密涨超9%，华大九天、富临精工涨超4%。",
+      "url": "https://flash.jin10.com/detail/20261222093845711800",
+      "source": "金十数据",
+      "category": "中国财经",
+      "published_at": "2026-12-22T09:38:45+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "81aa7b69944274ae",
+      "title": "A股创新药板块盘初上扬，石药景峰涨停，百诚医药、陇神戎发、海翔药业、哈三联、昊帆生物跟涨。",
+      "url": "https://flash.jin10.com/detail/20261222093736805800",
+      "source": "金十数据",
+      "category": "中国财经",
+      "published_at": "2026-12-22T09:37:36+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "9e799eb9d4275e1c",
+      "title": "12月22日央行开展2470亿元隔夜逆回购操作",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752712.shtml",
+      "source": "中新网财经",
+      "category": "中国财经",
+      "published_at": "2026-12-22T09:36:38+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": "中新网12月22日电 据中国人民银行网站消息，2026年12月22日中国人民银行以固定利率、数量招标方式开展了2470亿元隔夜逆回购操作，全额满足了一级交易商需求。具体情况如下："
+    },
+    {
+      "id": "ae496c04e7473164",
+      "title": "A股固态电池板块盘初冲高，龙蟠科技涨停，先惠技术涨超10%，鹿山新材、力王股份、海目星、德尔股份、利元亨跟涨。",
+      "url": "https://flash.jin10.com/detail/20261222093615556800",
+      "source": "金十数据",
+      "category": "中国财经",
+      "published_at": "2026-12-22T09:36:15+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "70fe715cb9ad49eb",
+      "title": "固态电池概念表现活跃 先惠技术涨超10%",
+      "url": "https://www.cls.cn/detail/2568457",
+      "source": "财联社",
+      "category": "中国财经",
+      "published_at": "2026-12-22T09:36:06+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "c68ce429ffbc96e1",
+      "title": "港股人工智能股走低，贝克微(02149.HK)跌超7%。天数智芯(09903.HK)跌超5%，智谱(02513.HK)、华虹宏力(01347.HK)跌超2%。",
+      "url": "https://flash.jin10.com/detail/20261222093606691800",
+      "source": "金十数据",
+      "category": "中国财经",
+      "published_at": "2026-12-22T09:36:06+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "a548b416af3d49dc",
+      "title": "固态电池概念盘初走强，龙蟠科技涨停，先惠技术涨超10%，曼恩斯特、力王股份、海目星、先导智能跟涨。",
+      "url": "https://wallstreetcn.com/livenews/3218765",
+      "source": "华尔街见闻",
+      "category": "中国财经",
+      "published_at": "2026-12-22T09:35:38+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "8ae9760aafa5f600",
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "世界要闻",
+      "published_at": "2026-12-22T09:35:15+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology."
+    },
+    {
+      "id": "e1614d82ca2d62ee",
+      "title": "人形机器人概念反复走强 秦川机床直线涨停",
+      "url": "https://www.cls.cn/detail/2568458",
+      "source": "财联社",
+      "category": "中国财经",
+      "published_at": "2026-12-22T09:34:47+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "b8f6cf8995364a3f",
+      "title": "LG电子扩大与谷歌汽车软件合作 将测试3D渲染及Gemini车载功能",
+      "url": "https://www.cls.cn/detail/2568459",
+      "source": "财联社",
+      "category": "中国财经",
+      "published_at": "2026-12-22T09:34:20+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "c8e4e2e4b0ef8873",
+      "title": "A股房地产板块盘初走低，金科股份、福星股份、荣盛发展跌停，电子城、广宇集团、首开股份、华发股份、光大嘉宝等跟跌。",
+      "url": "https://flash.jin10.com/detail/20261222093345025800",
+      "source": "金十数据",
+      "category": "中国财经",
+      "published_at": "2026-12-22T09:33:45+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "be1db1ccdebcedcf",
+      "title": "机器人概念股开盘拉升，秦川机床直线涨停，丰立智能、长盈精密涨超10%，恒锋工具、步科股份、兆威机电涨超7%。",
+      "url": "https://wallstreetcn.com/livenews/3218763",
+      "source": "华尔街见闻",
+      "category": "中国财经",
+      "published_at": "2026-12-22T09:33:31+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "683c5c32c1fa2b32",
+      "title": "A股CXO概念开盘活跃，义翘神州涨超8%，东方海洋、睿智医药、百花医药等涨幅居前。",
+      "url": "https://flash.jin10.com/detail/20261222093317269800",
+      "source": "金十数据",
+      "category": "中国财经",
+      "published_at": "2026-12-22T09:33:17+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "23878dfbbc25b802",
+      "title": "A股人形机器人板块走高，丰立智能涨超16%，恒锋工具、长盈精密、秦川机床涨超10%，高测股份、维宏股份、步科股份等跟涨。",
+      "url": "https://flash.jin10.com/detail/20261222093308937800",
+      "source": "金十数据",
+      "category": "中国财经",
+      "published_at": "2026-12-22T09:33:08+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "e17d649d0ad7b607",
+      "title": "恒生科技指数下跌1%。",
+      "url": "https://wallstreetcn.com/livenews/3218761",
+      "source": "华尔街见闻",
+      "category": "中国财经",
+      "published_at": "2026-12-22T09:32:39+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "ce02f5782bf258fa",
+      "title": "财联社12月22日电，韩国财政部准备采取措施以稳定股票、债券和外汇市场。",
+      "url": "https://www.cls.cn/detail/2568455",
+      "source": "财联社",
+      "category": "世界要闻",
+      "published_at": "2026-12-22T09:32:07+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "e09f640537b52625",
+      "title": "恒生科技指数跌幅扩大至1%，恒生指数现跌0.11%。",
+      "url": "https://flash.jin10.com/detail/20261222093137999800",
+      "source": "金十数据",
+      "category": "中国财经",
+      "published_at": "2026-12-22T09:31:37+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "5a30478a3a737706",
+      "title": "财联社12月22日电，韩国财政部将于明年逐步取消全国范围的燃油价格上限。",
+      "url": "https://www.cls.cn/detail/2568454",
+      "source": "财联社",
+      "category": "世界要闻",
+      "published_at": "2026-12-22T09:31:31+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "436476893031cd5c",
+      "title": "国债期货早盘开盘",
+      "url": "https://flash.jin10.com/detail/20261222093109027800",
+      "source": "金十数据",
+      "category": "中国财经",
+      "published_at": "2026-12-22T09:31:09+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "6be1bacec8f20d41",
+      "title": "财联社12月22日电，恒生科技指数下跌1%至3,605.01点。",
+      "url": "https://www.cls.cn/detail/2568452",
+      "source": "财联社",
+      "category": "中国财经",
+      "published_at": "2026-12-22T09:31:08+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "a93903ef18ca1a1f",
+      "title": "股指期货早盘开盘",
+      "url": "https://flash.jin10.com/detail/20261222093105331800",
+      "source": "金十数据",
+      "category": "中国财经",
+      "published_at": "2026-12-22T09:31:05+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "fa0a0020bba36727",
+      "title": "韩国财政部长：预计今年韩国GDP将增长3.8%。 预计2027年GDP增长率为3.9%。 预计2026年通胀率为2.7%，2027年为2.4%。",
+      "url": "https://wallstreetcn.com/livenews/3218760",
       "source": "华尔街见闻",
       "category": "世界要闻",
-      "published_at": "2026-12-22T03:20:41+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
+      "published_at": "2026-12-22T09:31:03+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
       "summary": ""
     },
     {
-      "id": "17edd14bd06aa719",
-      "title": "美银预计比特币复苏之路漫长",
-      "url": "https://wallstreetcn.com/livenews/3218656",
+      "id": "0543d128fe9c836e",
+      "title": "A股网络安全、量子科技概念局部活跃，海能达、太极股份走出4连板，吉大正元、天威视讯2连板，三六零、中国长城、格尔软件、安恒信息等涨幅靠前。",
+      "url": "https://flash.jin10.com/detail/20261222093058436800",
+      "source": "金十数据",
+      "category": "中国财经",
+      "published_at": "2026-12-22T09:30:58+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "fcce40caa32fc908",
+      "title": "美国总统特朗普周二日程一览",
+      "url": "https://flash.jin10.com/detail/20261222093034251800",
+      "source": "金十数据",
+      "category": "世界要闻",
+      "published_at": "2026-12-22T09:30:34+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "1c35ff0bd9bd2e9d",
+      "title": "网络安全、量子科技概念继续活跃 海能达、太极股份4连板",
+      "url": "https://www.cls.cn/detail/2568447",
+      "source": "财联社",
+      "category": "中国财经",
+      "published_at": "2026-12-22T09:30:03+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "4233e1d05fb18c3f",
+      "title": "【盘中宝】细分技术获得历史性突破，该行业正从技术验证向规模化、商业化运营加速迈进，这家企业旗下公司深度参与多个重要项目",
+      "url": "https://www.cls.cn/detail/2568393",
+      "source": "财联社",
+      "category": "中国财经",
+      "published_at": "2026-12-22T09:29:11+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "b63c37b7b58cf4f3",
+      "title": "财联社12月22日电，韩国预计2027年GDP增长3.9%。",
+      "url": "https://www.cls.cn/detail/2568448",
+      "source": "财联社",
+      "category": "世界要闻",
+      "published_at": "2026-12-22T09:28:52+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "456747c405b44acf",
+      "title": "竞价看龙头",
+      "url": "https://www.cls.cn/detail/2568446",
+      "source": "财联社",
+      "category": "中国财经",
+      "published_at": "2026-12-22T09:28:16+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "d21c37c73dc6baaf",
+      "title": "上证指数开盘报3620.39点，跌0.11%。 深证成指开盘报10810.58点，跌0.21%。 创业板指开盘报2360.03点，跌0.22%。 沪深300开盘报3980.92点，跌0.16%。 科创50开盘报1324.73点，跌0.39%。 中证500开盘报6563.15点，跌0.13%。 中证1000开盘报6253.79点，跌0.08%。",
+      "url": "https://wallstreetcn.com/livenews/3218756",
       "source": "华尔街见闻",
       "category": "中国财经",
-      "published_at": "2026-12-22T03:19:33+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
+      "published_at": "2026-12-22T09:25:04+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
       "summary": ""
+    },
+    {
+      "id": "e2eefe7f1c9f6c65",
+      "title": "日本财务大臣片山皋月：预算案正处于刺激工资增长和投资的关键时刻。 预算必须促进经济向增长型转型。 相信我们能够维持市场对债券发行的信心。",
+      "url": "https://wallstreetcn.com/livenews/3218755",
+      "source": "华尔街见闻",
+      "category": "世界要闻",
+      "published_at": "2026-12-22T09:24:53+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "e101186d363222be",
+      "title": "中国央行公开市场开展2470亿元隔夜逆回购操作，操作利率1.25%。",
+      "url": "https://wallstreetcn.com/livenews/3218753",
+      "source": "华尔街见闻",
+      "category": "中国财经",
+      "published_at": "2026-12-22T09:22:38+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "d4de8b930c731a9d",
+      "title": "香港恒生指数开盘跌0.08%，报22196.64点。恒生科技指数跌0.45%。",
+      "url": "https://wallstreetcn.com/livenews/3218752",
+      "source": "华尔街见闻",
+      "category": "中国财经",
+      "published_at": "2026-12-22T09:21:25+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "5520e1ffdcb4788e",
+      "title": "国资委：以务实举措和工作成效服务推动农业农村现代化",
+      "url": "https://wallstreetcn.com/livenews/3218751",
+      "source": "华尔街见闻",
+      "category": "中国财经",
+      "published_at": "2026-12-22T09:17:46+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "175f7aa7e9ed70ad",
+      "title": "国资委：围绕关键核心技术、重大技术装备、基础材料、基础软件等集中攻坚",
+      "url": "https://wallstreetcn.com/livenews/3218750",
+      "source": "华尔街见闻",
+      "category": "中国财经",
+      "published_at": "2026-12-22T09:17:16+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "d80250c0c6a2848b",
+      "title": "人民币兑美元中间价报6.7060，上调23点；上一交易日中间价6.7083，上一交易日官方收盘价6.7101，上日夜盘报收6.7066。",
+      "url": "https://wallstreetcn.com/livenews/3218749",
+      "source": "华尔街见闻",
+      "category": "中国财经",
+      "published_at": "2026-12-22T09:15:17+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "24fac89111c74ffe",
+      "title": "韩国首尔综指下跌2%。",
+      "url": "https://wallstreetcn.com/livenews/3218747",
+      "source": "华尔街见闻",
+      "category": "世界要闻",
+      "published_at": "2026-12-22T09:11:45+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "c5ec7712bf3ec207",
+      "title": "转型关键期，中国经济“向新向优向好”的底气何来",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752703.shtml",
+      "source": "中新网财经",
+      "category": "中国财经",
+      "published_at": "2026-12-22T09:07:40+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": "“2026年作为‘十五五’的开局之年，其实是中国经济周期筑底、内生动能重塑的关键之年，工业、服务业、出口保持较强的韧性，GDP平减指数由负转正，预计全年经济增长4.6%左右，能够实现年初设置的既定目标。”12月20日，在中国宏观经济论坛(CMF)创建二十周年年度论坛上，中国人民大学国家发展与战略研究院副院长、CMF主要成员刘晓光如是说。"
+    },
+    {
+      "id": "e10e40aa40a737a3",
+      "title": "大模型付费能解决盈利难题吗",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752702.shtml",
+      "source": "中新网财经",
+      "category": "中国财经",
+      "published_at": "2026-12-22T09:05:48+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": "本报记者 张尤佳 黄 鑫"
+    },
+    {
+      "id": "d58cb0549c85fc33",
+      "title": "我国快递年业务量首次突破2000亿件，创历史新高",
+      "url": "https://wallstreetcn.com/livenews/3218746",
+      "source": "华尔街见闻",
+      "category": "中国财经",
+      "published_at": "2026-12-22T09:02:43+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "dbc166d5230aaf49",
+      "title": "我国快递年业务量首次突破2000亿件",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752700.shtml",
+      "source": "中新网财经",
+      "category": "中国财经",
+      "published_at": "2026-12-22T09:02:18+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": "中新网12月22日电 据国家邮政局网站消息，国家邮政局监测数据显示，12月21日，2026年第2000亿件快件产生，是一票由顺丰速运承运、从浙江杭州发往内蒙古乌兰察布的算力服务器。从2021年快递年业务量首次突破1000亿件，到2026年迈上2000亿件的新台阶，我国邮政快递市场规模持续壮大，发展质量稳步提升，折射出国民经济稳健前行、动能向新、结构向优的良好态势。"
+    },
+    {
+      "id": "c2bfcff7d1f9d2a8",
+      "title": "富时中国A50指数期货盘初跌0.26%，上一个交易日夜盘收跌0.17%。",
+      "url": "https://wallstreetcn.com/livenews/3218745",
+      "source": "华尔街见闻",
+      "category": "中国财经",
+      "published_at": "2026-12-22T09:00:43+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "5df473bf60a8425f",
+      "title": "商品期货开盘，沪银、液化气、焦炭主力合约跌超1%，双胶纸涨超2%，豆粕、豆二涨超1%。",
+      "url": "https://wallstreetcn.com/livenews/3218744",
+      "source": "华尔街见闻",
+      "category": "中国财经",
+      "published_at": "2026-12-22T09:00:03+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "92d59b73091378da",
+      "title": "中信证券：预计美联储2027年1月将再次加息25bps",
+      "url": "https://wallstreetcn.com/livenews/3218742",
+      "source": "华尔街见闻",
+      "category": "世界要闻",
+      "published_at": "2026-12-22T08:57:16+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "afba618629a845e4",
+      "title": "美媒：黄仁勋致员工年终信中再次致歉 承诺全力以赴重赢信任",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752698.shtml",
+      "source": "中新网国际",
+      "category": "世界要闻",
+      "published_at": "2026-12-22T08:52:33+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": "中新网12月22日电 据美国消费者新闻与商业频道(CNBC)报道，当地时间12月21日，英伟达首席执行官黄仁勋在给员工的年终内部信中，就公司过去几周接连陷入风波向员工道歉，承诺将竭尽全力重新赢得员工的信任。"
+    },
+    {
+      "id": "9a59dd27221d3697",
+      "title": "以色列新总理将与特朗普会晤 伊朗和加沙或为关键议题",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752696.shtml",
+      "source": "中新网国际",
+      "category": "世界要闻",
+      "published_at": "2026-12-22T08:49:31+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": "中新网12月22日电 据美联社及美国有线电视新闻网(CNN)报道，以色列新任总理艾森科特将于当地时间22日与美国总统特朗普在美佛罗里达州海湖庄园举行首次面对面会晤。伊朗战事和加沙问题预计将成为双方讨论的关键议题。"
+    },
+    {
+      "id": "a6dab922b10984ed",
+      "title": "两市融资余额增加53.20亿元",
+      "url": "https://wallstreetcn.com/livenews/3218741",
+      "source": "华尔街见闻",
+      "category": "中国财经",
+      "published_at": "2026-12-22T08:46:50+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "0237cddda1466c6e",
+      "title": "塞尔维亚前总理武切维奇被捕 是反腐清查还是政坛交锋？",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752695.shtml",
+      "source": "中新网国际",
+      "category": "世界要闻",
+      "published_at": "2026-12-22T08:45:09+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": "武契奇怒了！| 国际早察"
+    },
+    {
+      "id": "101dc61de5ff70fc",
+      "title": "美明尼苏达州候任州长克洛布彻宣布参议院席位继任人选",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752688.shtml",
+      "source": "中新网国际",
+      "category": "世界要闻",
+      "published_at": "2026-12-22T08:35:08+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": "中新社华盛顿12月21日电 (记者 沙晗汀)美国明尼苏达州候任州长、联邦参议员克洛布彻当地时间21日宣布，明尼苏达州联邦众议员莫里森(Kelly Morrison)将在明年新一届国会接替她在参议院的席位。"
+    },
+    {
+      "id": "4e23d7a3ea25d527",
+      "title": "澳洲联储公布12月会议纪要。 澳洲联储：政策可能需要在一段时间内保持限制性。 将采取一切必要措施，使CPI可持续地恢复到目标水平。",
+      "url": "https://wallstreetcn.com/livenews/3218740",
+      "source": "华尔街见闻",
+      "category": "中国财经",
+      "published_at": "2026-12-22T08:34:15+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "069a88bf8134600c",
+      "title": "美国国会两院通过芯片出口管控法案，将提交特朗普签署",
+      "url": "https://wallstreetcn.com/livenews/3218739",
+      "source": "华尔街见闻",
+      "category": "世界要闻",
+      "published_at": "2026-12-22T08:30:31+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "d2737481d46487d7",
+      "title": "韩国首尔综指下跌1%，至5236.53点。",
+      "url": "https://wallstreetcn.com/livenews/3218738",
+      "source": "华尔街见闻",
+      "category": "世界要闻",
+      "published_at": "2026-12-22T08:19:36+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "b13fa47e869beadc",
+      "title": "事关肿瘤治疗，CAR-T医疗服务费用纳入医保支付",
+      "url": "https://wallstreetcn.com/livenews/3218736",
+      "source": "华尔街见闻",
+      "category": "中国财经",
+      "published_at": "2026-12-22T08:03:02+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "4d43a5b823cd4932",
+      "title": "日经225指数低开0.07%。韩国首尔综指低开0.5%。",
+      "url": "https://wallstreetcn.com/livenews/3218735",
+      "source": "华尔街见闻",
+      "category": "世界要闻",
+      "published_at": "2026-12-22T08:01:26+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "c98a48ffdb0bc61a",
+      "title": "中国即将发行或正在发行的地方政府债",
+      "url": "https://wallstreetcn.com/livenews/3218734",
+      "source": "华尔街见闻",
+      "category": "中国财经",
+      "published_at": "2026-12-22T08:00:00+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": ""
+    },
+    {
+      "id": "c593c6c48c9eb064",
+      "title": "安理会通过决议 向联大推荐波拉德为联合国代理秘书长",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752671.shtml",
+      "source": "中新网国际",
+      "category": "世界要闻",
+      "published_at": "2026-12-22T07:46:01+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": "中新网12月22日电 据联合国官网消息，当地时间21日，联合国安理会向联大推荐主管管理战略、政策和合规事务的联合国副秘书长凯瑟琳·波拉德为联合国代理秘书长，任期从2027年1月1日至2月28日，为期两个月。"
+    },
+    {
+      "id": "43158fa6d6f438e1",
+      "title": "美“星舰”再次实施第16次试飞 发射塔成功捕获助推器",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752670.shtml",
+      "source": "中新网国际",
+      "category": "世界要闻",
+      "published_at": "2026-12-22T07:44:55+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": "中新网12月22日电 据美国有线电视新闻网(CNN)报道，美国中部时间12月21日下午，美国太空探索技术公司(SpaceX)重型运载火箭“星舰”于从得克萨斯州发射升空，实施第16次试飞。"
+    },
+    {
+      "id": "f211be909e473666",
+      "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "世界要闻",
+      "published_at": "2026-12-22T07:06:49+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats."
+    },
+    {
+      "id": "000ccaecc37a9126",
+      "title": "下任联合国秘书长“难产” 安理会推荐代理联合国秘书长",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752665.shtml",
+      "source": "中新网国际",
+      "category": "世界要闻",
+      "published_at": "2026-12-22T07:03:18+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": "中新社联合国12月21日电 (记者 王帆)随着圣诞和新年假期临近，下任联合国秘书长人选遴选仍陷入僵局。联合国安理会21日推荐联合国副秘书长凯瑟琳·波拉德为代理联合国秘书长。"
+    },
+    {
+      "id": "52c7378456034e47",
+      "title": "Why Canada is asking citizens to keep cash on hand",
+      "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "世界要闻",
+      "published_at": "2026-12-22T07:02:47+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": "New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks."
+    },
+    {
+      "id": "6907129f9106a043",
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "世界要闻",
+      "published_at": "2026-12-22T06:46:57+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals."
+    },
+    {
+      "id": "0fed73e8bd238cf3",
+      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "世界要闻",
+      "published_at": "2026-12-22T06:44:35+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building."
+    },
+    {
+      "id": "846c39904129911e",
+      "title": "从“一个人”到“一群人” OPC创业者迎接新考题",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752661.shtml",
+      "source": "中新网财经",
+      "category": "中国财经",
+      "published_at": "2026-12-22T06:33:42+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": "以OPC(一人公司)的身份踏上创业之路的7个多月里，北京岩火教育科技有限公司创始人陈烨最大的体会是：“一个人能出发，靠的是AI；能走远，靠的是一群人。”"
+    },
+    {
+      "id": "965da994368f274e",
+      "title": "花5000元刷恶意差评 就能逼一家店关门！黑灰产链条如何掐断",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752659.shtml",
+      "source": "中新网财经",
+      "category": "中国财经",
+      "published_at": "2026-12-22T06:24:38+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": "点外卖、挑餐厅，先看一眼评价，是很多人的习惯。可如果那条让你退避三舍的“吃了拉肚子”“食材不干净”，其实是被人花钱写出来的呢？"
+    },
+    {
+      "id": "a5d530b4fde0cca0",
+      "title": "法国外长巴罗进入加沙地带",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752657.shtml",
+      "source": "中新网国际",
+      "category": "世界要闻",
+      "published_at": "2026-12-22T06:09:59+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
+      "summary": "中新社巴黎12月21日电 (李洋 龚梦婷)法国外长巴罗21日通过社交媒体确认他当天进入了加沙地带。"
     },
     {
       "id": "7897fa763b3e6ea7",
@@ -320,68 +1110,8 @@
       "source": "BBC World",
       "category": "世界要闻",
       "published_at": "2026-12-22T03:12:03+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
       "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas."
-    },
-    {
-      "id": "b3d9322a897536bc",
-      "title": "Meta Platforms遭起诉：其MuseAI智能体访问了Signal应用‌",
-      "url": "https://www.cls.cn/detail/2568298",
-      "source": "财联社",
-      "category": "中国财经",
-      "published_at": "2026-12-22T03:09:35+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": ""
-    },
-    {
-      "id": "458d9e63835a546d",
-      "title": "杰富瑞裁减美国利率与机构债券交易部门人员‌",
-      "url": "https://www.cls.cn/detail/2568297",
-      "source": "财联社",
-      "category": "世界要闻",
-      "published_at": "2026-12-22T03:06:04+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": ""
-    },
-    {
-      "id": "4de319b2d52de1b4",
-      "title": "美国参议院民主党领导人Schumer：我也赞同参议员Warren的立场，即英伟达与Hugging Face之间的交易引起反垄断担忧。",
-      "url": "https://wallstreetcn.com/livenews/3218654",
-      "source": "华尔街见闻",
-      "category": "世界要闻",
-      "published_at": "2026-12-22T03:04:26+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": ""
-    },
-    {
-      "id": "695d2ce61542ed71",
-      "title": "财联社12月22日电，恒指期货夜盘收涨0.16%，报22243点，高水28点。",
-      "url": "https://www.cls.cn/detail/2568295",
-      "source": "财联社",
-      "category": "中国财经",
-      "published_at": "2026-12-22T03:01:33+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": ""
-    },
-    {
-      "id": "9cc625294b132a60",
-      "title": "在岸人民币兑美元（CNY）北京时间03:00收报6.7066元，较上周五夜盘收盘跌36点。成交量414.63亿美元。",
-      "url": "https://wallstreetcn.com/livenews/3218652",
-      "source": "华尔街见闻",
-      "category": "中国财经",
-      "published_at": "2026-12-22T03:01:29+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": ""
-    },
-    {
-      "id": "7ff913427ffa6ab5",
-      "title": "恒生指数主连夜盘收涨0.16%，报22243点。 恒生科技指数主连夜盘收跌0.16%，报3634点。",
-      "url": "https://wallstreetcn.com/livenews/3218651",
-      "source": "华尔街见闻",
-      "category": "中国财经",
-      "published_at": "2026-12-22T03:00:10+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": ""
     },
     {
       "id": "5308a1c2b685022e",
@@ -390,78 +1120,8 @@
       "source": "BBC World",
       "category": "世界要闻",
       "published_at": "2026-12-22T02:58:37+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
       "summary": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said."
-    },
-    {
-      "id": "3f64333d4296bec0",
-      "title": "受AI热潮推动，拥有百年历史的私募债市场三年内规模翻倍",
-      "url": "https://wallstreetcn.com/livenews/3218650",
-      "source": "华尔街见闻",
-      "category": "中国财经",
-      "published_at": "2026-12-22T02:58:36+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": ""
-    },
-    {
-      "id": "703ae65ffc817f2d",
-      "title": "SpaceX网站显示，截至12月17日，SpaceX已向美国儿童名下的920万个特朗普账户各分配一股A类股票。",
-      "url": "https://wallstreetcn.com/livenews/3218649",
-      "source": "华尔街见闻",
-      "category": "世界要闻",
-      "published_at": "2026-12-22T02:49:45+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": ""
-    },
-    {
-      "id": "1f389f0197a40113",
-      "title": "希腊总理：我们是欧盟与印度之间的桥梁，我很高兴看到印度对投资希腊的兴趣日益浓厚。",
-      "url": "https://wallstreetcn.com/livenews/3218648",
-      "source": "华尔街见闻",
-      "category": "世界要闻",
-      "published_at": "2026-12-22T02:49:39+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": ""
-    },
-    {
-      "id": "0c90a4246f47242c",
-      "title": "财联社12月22日电，英伟达CEO黄仁勋在周一的备忘录中表示：“我让你们失望了。我对自己的个人过失以及由此给你们带来的痛苦深感遗憾。”",
-      "url": "https://www.cls.cn/detail/2568294",
-      "source": "财联社",
-      "category": "中国财经",
-      "published_at": "2026-12-22T02:49:33+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": ""
-    },
-    {
-      "id": "b08b2740eb504f72",
-      "title": "‌SpaceX股票现已交到920万美国儿童手中‌",
-      "url": "https://www.cls.cn/detail/2568293",
-      "source": "财联社",
-      "category": "世界要闻",
-      "published_at": "2026-12-22T02:48:38+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": ""
-    },
-    {
-      "id": "0dc35aaef44425f8",
-      "title": "伊朗陆军表示，已使用一体化防空网络在霍尔木兹海峡以东击落一架美国MQ-1无人机。",
-      "url": "https://wallstreetcn.com/livenews/3218647",
-      "source": "华尔街见闻",
-      "category": "世界要闻",
-      "published_at": "2026-12-22T02:44:11+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": ""
-    },
-    {
-      "id": "f6a515f16e7adb1e",
-      "title": "财联社12月22日电，黄仁勋告诉员工英伟达将加大技术保护力度。",
-      "url": "https://www.cls.cn/detail/2568291",
-      "source": "财联社",
-      "category": "中国财经",
-      "published_at": "2026-12-22T02:36:28+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": ""
     },
     {
       "id": "5271806b2e7dbc25",
@@ -470,68 +1130,8 @@
       "source": "BBC World",
       "category": "世界要闻",
       "published_at": "2026-12-22T02:35:49+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
       "summary": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks."
-    },
-    {
-      "id": "5aa9ac5c62707cdd",
-      "title": "黄仁勋发表年终信，试图提振英伟达员工士气，称自己将“全力以赴”",
-      "url": "https://wallstreetcn.com/livenews/3218646",
-      "source": "华尔街见闻",
-      "category": "中国财经",
-      "published_at": "2026-12-22T02:35:38+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": ""
-    },
-    {
-      "id": "aa7f788234358193",
-      "title": "财联社12月22日电，上期所原油期货夜盘收跌1.15%，报577.9元/桶。",
-      "url": "https://www.cls.cn/detail/2568290",
-      "source": "财联社",
-      "category": "中国财经",
-      "published_at": "2026-12-22T02:30:27+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": ""
-    },
-    {
-      "id": "8405e62ae3739ece",
-      "title": "财联社12月22日电，美联储周一隔夜逆回购协议（RRP）使用规模为2.96亿美元。",
-      "url": "https://www.cls.cn/detail/2568289",
-      "source": "财联社",
-      "category": "世界要闻",
-      "published_at": "2026-12-22T02:17:26+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": ""
-    },
-    {
-      "id": "6cc67b346f16cca8",
-      "title": "财联社12月22日电，迪士尼表示，《复仇者联盟》周末全球票房总计为9.772亿美元。",
-      "url": "https://www.cls.cn/detail/2568288",
-      "source": "财联社",
-      "category": "世界要闻",
-      "published_at": "2026-12-22T02:08:22+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": ""
-    },
-    {
-      "id": "35336ca3a956eb7b",
-      "title": "美据报在伊拉克袭击伊朗目标",
-      "url": "https://www.cls.cn/detail/2568287",
-      "source": "财联社",
-      "category": "世界要闻",
-      "published_at": "2026-12-22T02:07:16+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": ""
-    },
-    {
-      "id": "4b5ea14541290ad9",
-      "title": "Anthropic发布Claude宪法的更新版本",
-      "url": "https://www.cls.cn/detail/2568286",
-      "source": "财联社",
-      "category": "中国财经",
-      "published_at": "2026-12-22T02:02:10+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": ""
     },
     {
       "id": "372f7bf9a7e8abaf",
@@ -540,78 +1140,8 @@
       "source": "BBC World",
       "category": "世界要闻",
       "published_at": "2026-12-22T01:59:27+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
       "summary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era."
-    },
-    {
-      "id": "5352d2b97631b3f3",
-      "title": "LME金属收盘涨跌不一",
-      "url": "https://www.cls.cn/detail/2568285",
-      "source": "财联社",
-      "category": "中国财经",
-      "published_at": "2026-12-22T01:53:26+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": ""
-    },
-    {
-      "id": "ef79e284318b91e2",
-      "title": "伊朗称在霍尔木兹海峡西部击落一架美军无人机",
-      "url": "https://www.cls.cn/detail/2568284",
-      "source": "财联社",
-      "category": "世界要闻",
-      "published_at": "2026-12-22T01:38:53+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": ""
-    },
-    {
-      "id": "77bd17f3bc2e2a8f",
-      "title": "以色列新总理将与特朗普核心谈伊朗",
-      "url": "https://www.cls.cn/detail/2568283",
-      "source": "财联社",
-      "category": "世界要闻",
-      "published_at": "2026-12-22T01:36:55+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": ""
-    },
-    {
-      "id": "915817b86e6d787f",
-      "title": "财联社12月22日电，智利国家铜业公司已限制并停止了安第纳选矿厂的运营。",
-      "url": "https://www.cls.cn/detail/2568282",
-      "source": "财联社",
-      "category": "中国财经",
-      "published_at": "2026-12-22T01:24:30+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": ""
-    },
-    {
-      "id": "40bf5dda036f3247",
-      "title": "财联社12月22日电，意大利竞争监管机构就数字订阅问题对谷歌(GOOG.O)和微软(MSFT.O)展开调查。",
-      "url": "https://www.cls.cn/detail/2568281",
-      "source": "财联社",
-      "category": "中国财经",
-      "published_at": "2026-12-22T01:15:13+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": ""
-    },
-    {
-      "id": "2e6089404dbc6c50",
-      "title": "财联社12月22日电，波音称，通用电气正着手重新设计GE9X发动机，此前测试未通过，解决发动机问题是777-9交付路径的关键。",
-      "url": "https://www.cls.cn/detail/2568278",
-      "source": "财联社",
-      "category": "中国财经",
-      "published_at": "2026-12-22T01:01:03+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": ""
-    },
-    {
-      "id": "ae19050bd3aa0185",
-      "title": "一辆载有伊朗人的汽车在伊拉克起火 致2死1伤",
-      "url": "https://www.cls.cn/detail/2568275",
-      "source": "财联社",
-      "category": "世界要闻",
-      "published_at": "2026-12-22T00:48:48+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": ""
     },
     {
       "id": "1ee7a3ad851236fb",
@@ -620,18 +1150,8 @@
       "source": "BBC World",
       "category": "世界要闻",
       "published_at": "2026-12-22T00:47:35+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
       "summary": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation."
-    },
-    {
-      "id": "6055157d4cefa543",
-      "title": "China vows measures against US laws to restrict AI chip exports",
-      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "世界要闻",
-      "published_at": "2026-12-21T23:54:41+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China."
     },
     {
       "id": "431c96b37230d485",
@@ -640,7 +1160,7 @@
       "source": "BBC World",
       "category": "世界要闻",
       "published_at": "2026-12-21T23:23:05+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
       "summary": "The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism."
     },
     {
@@ -650,7 +1170,7 @@
       "source": "中新网财经",
       "category": "中国财经",
       "published_at": "2026-12-21T23:11:29+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
       "summary": "央视网消息：近期，我国北方多地的中小学生先后放了雪假。雪假和寒假不同，它是部分地区嵌在教学安排里的地方性假期，多数为3个工作日与周末连休形成5天假期。雪假让学生们在课业中得到暂时放松，也打开了一扇消费窗口。"
     },
     {
@@ -660,7 +1180,7 @@
       "source": "中新网财经",
       "category": "中国财经",
       "published_at": "2026-12-21T23:08:08+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
       "summary": "“要坚持把‘三农’工作置于中国式现代化全局谋划推进”，日前召开的“十五五”时期首次中央农村工作会议，一如既往传递出重农强农的明确信号。"
     },
     {
@@ -670,7 +1190,7 @@
       "source": "中新网国际",
       "category": "世界要闻",
       "published_at": "2026-12-21T23:03:00+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
       "summary": "当地时间18日，日本政府召开内阁会议，正式通过旨在进一步扩军备武的新版“安保三文件”，提出推动“防卫力变革”，增强持续作战能力。连日来，日本各界持续发声，批评高市早苗政府强行通过新版“安保三文件”。据日本《朝日新闻》报道，近日，日本长崎县市民团体举行集会，反对政府强行让安保政策转向。"
     },
     {
@@ -680,528 +1200,8 @@
       "source": "中新网国际",
       "category": "世界要闻",
       "published_at": "2026-12-21T23:00:04+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
+      "fetched_at": "2026-12-22T10:22:51+08:00",
       "summary": "中国日报网12月21日电 12月18日，日本政府通过新版“安保三文件”，提出推动所谓“防卫力变革”，谋求增强持续作战能力。此前，日本最新《防卫白皮书》以“二战结束以来最严峻、最复杂的安全环境”自行定调周边局势，标志着东京正加速构建与其威胁认知相匹配的军事力量。与此同时，日本在历史叙事上的“修正”倾向持续引发亚洲邻国广泛担忧，外界普遍认为这是日本加速重新军事化的最新举动。"
-    },
-    {
-      "id": "8a29c8b00d710690",
-      "title": "意大利学者：海南自贸港封关首年跑出加速度",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752646.shtml",
-      "source": "中新网国际",
-      "category": "世界要闻",
-      "published_at": "2026-12-21T22:58:00+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": "海南热带海洋学院国际学院意大利籍教授周纳丹(Natan Colombo)12月18日在《中国日报》撰文称，海南自贸港封关首年成效丰硕，贸易效率、经济增长、企业竞争力和国际吸引力全面提升，彰显了高标准制度设计的有效性。"
-    },
-    {
-      "id": "2ba5978d87003b20",
-      "title": "全球媒体聚焦 | 外媒：绿色产业不仅拉动中国经济增长更帮助其他国家减碳",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752645.shtml",
-      "source": "中新网国际",
-      "category": "世界要闻",
-      "published_at": "2026-12-21T22:56:06+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": "据《日本时报》12月21日报道称，中国的绿色产业不仅对中国经济增长做出贡献，也帮助其他国家实现减碳。"
-    },
-    {
-      "id": "6907129f9106a043",
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "世界要闻",
-      "published_at": "2026-12-21T22:53:39+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals."
-    },
-    {
-      "id": "5f18333ab3dc1a57",
-      "title": "中新网评：濒死病猪非法屠宰销售，追责之后更须补漏",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752642.shtml",
-      "source": "中新网财经",
-      "category": "中国财经",
-      "published_at": "2026-12-21T22:43:21+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": "中新网北京12月21日电(钟兴真)媒体暗访曝光哈尔滨市濒死病猪非法屠宰销售事件后，12月19日，国务院食安办、公安部、农业农村部、市场监管总局约谈哈尔滨市人民政府主要负责人。"
-    },
-    {
-      "id": "b16122a75414c55f",
-      "title": "国产光子CT批量启程 沈阳高端医疗装备产业迈入规模交付新阶段",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752575.shtml",
-      "source": "中新网财经",
-      "category": "中国财经",
-      "published_at": "2026-12-21T22:36:10+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": "中新网沈阳12月21日电 (记者 赵桂华)12月20日，三台 NeuViz P10宽体光子计数CT从沈阳市浑南区的总部研发生产基地同日启程，发往东北、西北、华东地区的医疗机构。"
-    },
-    {
-      "id": "b82532b824def0b3",
-      "title": "山西太原打造“4+4+3”产业支撑格局 因地制宜发展新质生产力",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752564.shtml",
-      "source": "中新网财经",
-      "category": "中国财经",
-      "published_at": "2026-12-21T22:33:44+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": "中新网太原12月21日电 (记者 杨静)记者21日从中共山西省委宣传部、山西省人民政府新闻办公室举行的“开局起步‘十五五’”系列主题新闻发布会上获悉，作为省会城市和山西中部城市群核心，太原“十五五”时期将立足资源禀赋、尊重产业规律，打造“4+4+3”产业支撑格局，推动产业在扎实根基上“长”出来，加快构建特色鲜明、竞争力强的现代化产业体系。"
-    },
-    {
-      "id": "9cf03f90480b3cb1",
-      "title": "“深水油气水下生产系统研发及工业化应用”获海南省科技进步特等奖",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752566.shtml",
-      "source": "中新网财经",
-      "category": "中国财经",
-      "published_at": "2026-12-21T22:33:14+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": "中新网海口12月21日电 (记者 王晓斌)12月21日，海南省科学技术奖励大会在海口举行。中海石油(中国)有限公司海南分公司(下称“中国海油海南公司”)参与的“深水油气水下生产系统研发及工业化应用”项目获2025年度海南省科学技术进步奖特等奖。该项目在南海成功应用，打破了国外长期垄断。"
-    },
-    {
-      "id": "8be0c33e60bbc190",
-      "title": "护好“草原牌” 内蒙古“十五五”市场监管规划亮出硬指标",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752553.shtml",
-      "source": "中新网财经",
-      "category": "中国财经",
-      "published_at": "2026-12-21T22:24:50+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": "中新网呼和浩特12月21日电 题：护好“草原牌” 内蒙古“十五五”市场监管规划亮出硬指标"
-    },
-    {
-      "id": "f38187d72d6816e0",
-      "title": "浙江经济新刻度一线扫描：向制造深处要创新动能",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752570.shtml",
-      "source": "中新网财经",
-      "category": "中国财经",
-      "published_at": "2026-12-21T22:24:02+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": "中新网杭州12月21日电(奚金燕 蓝伊旎)21日，浙江省先进制造业大会在杭州召开。会上透露，今年浙江预计制造业增加值突破3万亿元，“415X”先进制造业集群挑起大梁，今年预计营收突破10万亿元，贡献规上工业营收增量的九成。"
-    },
-    {
-      "id": "20c4d8ad82d2c942",
-      "title": "西藏自治区人民政府与怀柔实验室签约 加快氢氧产业发展",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752551.shtml",
-      "source": "中新网财经",
-      "category": "中国财经",
-      "published_at": "2026-12-21T22:22:33+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": "中新网拉萨12月21日电 日前，西藏自治区人民政府与怀柔实验室在北京签署战略合作协议，西藏自治区党委副书记、自治区主席嘎玛泽登，怀柔实验室主任、中国工程院院士汤广福共同见证签约。西藏自治区氢氧工作专班办公室主任李宏军、怀柔实验室党委副书记方力代表双方签约。"
-    },
-    {
-      "id": "81778e4c3a595217",
-      "title": "2026高校科技成果交易会在重庆开幕",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752576.shtml",
-      "source": "中新网财经",
-      "category": "中国财经",
-      "published_at": "2026-12-21T22:21:45+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": "中新网重庆12月21日电 (记者 钟旖)2026高校科技成果交易会21日在重庆开幕。作为展示高校科技创新实力、推动科技创新与产业创新深度融合的重要平台，这是大会首次落地中国西部地区。"
-    },
-    {
-      "id": "0bd82f2f0a0a6316",
-      "title": "广东推动“粤字号”农产品走进京津冀大市场",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752549.shtml",
-      "source": "中新网财经",
-      "category": "中国财经",
-      "published_at": "2026-12-21T22:20:49+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": "中新网广州12月21日电 (记者 程景伟)据广东省农业农村厅消息，“粤字号”农产品品牌全国行(京津冀站)暨广东农产品展示展销中心(京津冀)启动活动近日在位于河北省保定高碑店市的首衡高碑店国际农产品交易中心举办。"
-    },
-    {
-      "id": "a466bb796c2f3866",
-      "title": "国铁济南局12月28日起实行新列车运行图 增开多趟跨省旅客列车",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752548.shtml",
-      "source": "中新网财经",
-      "category": "中国财经",
-      "published_at": "2026-12-21T22:18:35+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": "中新网济南12月21日电 (刘驰原)记者从中国铁路济南局集团有限公司(以下简称“国铁济南局”)获悉，12月28日零时起，国铁济南局将实行2027年一季度列车运行图，同时实施第二批列车车次变更，启用新的动车组列车车次编码体系。"
-    },
-    {
-      "id": "bb3c7ade4b214a8b",
-      "title": "马来西亚总理宣布改组内阁",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752607.shtml",
-      "source": "中新网国际",
-      "category": "世界要闻",
-      "published_at": "2026-12-21T22:18:29+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": "中新社吉隆坡12月21日电 (记者 刘育英)马来西亚总理安瓦尔21日宣布改组内阁，最高元首易卜拉欣已批准艾哈迈德·扎希德·哈米迪辞去副总理职务，由国防部长穆罕默德·哈立德·努尔丁接任副总理，安瓦尔本人则卸下财政部长职务，转而兼任内政部长。此次获任命人员预计将于12月22日宣誓就职。"
-    },
-    {
-      "id": "ff1b03e24137cbea",
-      "title": "“智向未来·海创姑苏”国际青年科技人才交流专场活动在苏州启幕",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752579.shtml",
-      "source": "中新网财经",
-      "category": "中国财经",
-      "published_at": "2026-12-21T22:17:55+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": "中新网苏州12月21日电(记者 常慕城)由中国国际人才交流中心、苏州市委人才办主办的“智向未来·海创姑苏”国际青年科技人才交流专场活动，21日在苏州启幕。超400名海内外嘉宾齐聚独墅湖畔，共赴这场以姑苏为名的“未来之约”。"
-    },
-    {
-      "id": "d69b47b69065f7aa",
-      "title": "前11月浙江余姚民企进出口破千亿元 电动汽车出口大增",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752585.shtml",
-      "source": "中新网财经",
-      "category": "中国财经",
-      "published_at": "2026-12-21T22:15:13+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": "中新网宁波12月21日电(项菁 董易鑫)余姚海关21日发布统计数据，今年1月至11月，浙江宁波余姚市民营企业进出口值首次突破千亿元，达1017.3亿元，同比增长17.1%。其中，电动汽车、集成电路等新动能产品出口表现抢眼，成为拉动增长的重要引擎。"
-    },
-    {
-      "id": "c54151df6e898116",
-      "title": "专家解析中国建立新上市药品首发价格形成机制：鼓励真创新",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752628.shtml",
-      "source": "中新网财经",
-      "category": "中国财经",
-      "published_at": "2026-12-21T22:14:57+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": "中新社北京12月21日电 (记者 李纯)中国国家医疗保障局21日公布相关通知，建立创新药等新上市药品首发价格形成机制。首都医科大学国家医疗保障研究院院长助理兼价格招采室主任蒋昌松当天在北京表示，这一机制守住了药品价格管理的定价入口，“鼓励真创新，防止伪创新”。"
-    },
-    {
-      "id": "0a2d9f19c9bd3c3a",
-      "title": "昆明长水国际机场南亚客货通航点达11个 居全国之首",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752587.shtml",
-      "source": "中新网财经",
-      "category": "中国财经",
-      "published_at": "2026-12-21T22:13:29+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": "中新网昆明12月21日电 (周灵)昆明长水国际机场21日消息，今年以来，该机场持续深耕国际航空网络建设，面向南亚东南亚的航空网络覆盖广度持续巩固提升。目前，该机场国际通航点达40个、覆盖18个国家；南亚东南亚客货通航点达35个，数量居全国第二位，其中南亚客货通航点11个，居全国之首。"
-    },
-    {
-      "id": "ed1d4c925064766e",
-      "title": "中华武侠IP碰撞羊城烟火 数字电竞赋能广州文商旅体融合",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752603.shtml",
-      "source": "中新网财经",
-      "category": "中国财经",
-      "published_at": "2026-12-21T22:09:43+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": "中新网广州12月21日电(记者 蔡敏婕)2026《永劫无间》咏武嘉年华21日在广州落下帷幕。这场为期4天的数字文娱活动，串联广州塔、广州体育馆两大城市地标，把中华武侠文化底蕴与前沿数字电竞融合，为广州文商旅体融合注入新动能。"
-    },
-    {
-      "id": "8c72fa1eb69201ac",
-      "title": "北京力争到2030年安全应急企业全口径营收达1800亿元",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752606.shtml",
-      "source": "中新网财经",
-      "category": "中国财经",
-      "published_at": "2026-12-21T22:08:31+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": "中新社北京12月21日电 (记者 吕少威)北京力争到2030年，安全应急企业全口径营业收入达到1800亿元人民币，专精特新“小巨人”企业达到60家以上，高端装备本地配套率稳步提升，推动企业参与制订一批国家/行业标准，攻克一批关键核心技术，研制一批标志性产品，培育一批企业技术中心和特色园区。"
-    },
-    {
-      "id": "d7b0cd855b4d0fee",
-      "title": "海南职务科技成果改革：海大科研人员可获100%所有权、95%以上收益权",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752612.shtml",
-      "source": "中新网财经",
-      "category": "中国财经",
-      "published_at": "2026-12-21T22:08:11+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": "中新网海口12月21日电 (记者 王晓斌 李宇凡)职务科技成果转化长期面临权属不清、收益分配顾虑。12月21日，海南省科学技术厅厅长陈杰在海南自贸港技术市场高质量发展会议上介绍，海南职务科技成果权属改革方案确定的政策框架在全国处于较优水平，海南大学给科研人员的所有权达100%、收益权达95%以上；其他中央在琼科研事业单位也参照执行海南政策。"
-    },
-    {
-      "id": "280409b6a879c702",
-      "title": "广西罗城“一池鳗鱼”激活山区乡村振兴新动能",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752611.shtml",
-      "source": "中新网财经",
-      "category": "中国财经",
-      "published_at": "2026-12-21T22:07:06+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": "中新网广西河池12月21日电(银兰娟)广西河池市罗城仫佬族自治县依托粤桂东西部协作机制，引进专业水产养殖龙头企业，高标准建设工厂化循环水鳗鱼养殖基地，让“一池鳗鱼”成为山区乡村振兴的“源头活水”。"
-    },
-    {
-      "id": "5cfcebc19ffefa60",
-      "title": "大连地区首单保税转口柴油业务落地",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752535.shtml",
-      "source": "中新网财经",
-      "category": "中国财经",
-      "published_at": "2026-12-21T22:05:30+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": "中新网大连12月21日电 (记者 杨毅)辽宁港口集团21日发布消息称，“联海101”轮装载9500吨柴油近日缓缓靠泊大连港石化有限公司(以下简称“大港石化”)10号泊位并启动卸船作业，这是大连地区首单保税转口柴油业务。"
-    },
-    {
-      "id": "ec2659ee942b2bb9",
-      "title": "中国消费品品种总量超2.6亿",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752532.shtml",
-      "source": "中新网财经",
-      "category": "中国财经",
-      "published_at": "2026-12-21T22:02:26+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": "中新社北京12月21日电 (记者 刘亮)中国物品编码中心董事长罗方平21日介绍，目前，中国消费品品种总量超2.6亿，规模全球领先。"
-    },
-    {
-      "id": "5cf9344499e3dd2b",
-      "title": "揭阳潮汕国际机场年旅客吞吐量突破1100万人次",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752531.shtml",
-      "source": "中新网财经",
-      "category": "中国财经",
-      "published_at": "2026-12-21T22:02:14+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": "中新社广东揭阳12月21日电 (记者 郭军)据广东省机场集团21日通报，揭阳潮汕国际机场年旅客吞吐量当日突破1100万人次，自去年成为广东第四座千万级机场以来，客流规模再攀新高。"
-    },
-    {
-      "id": "305bca37a1d1ad68",
-      "title": "江苏江阴至印度外贸直航航线开通",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752529.shtml",
-      "source": "中新网财经",
-      "category": "中国财经",
-      "published_at": "2026-12-21T21:51:24+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": "中新社南京12月21日电 (刘杰 米秋健)伊万里(IMARI)轮21日载运72台储能柜从江苏江阴港装船出运，驶往印度那瓦西瓦港。江苏江阴至印度外贸直航航线由此开通。该航线是2026年江阴港至比利时、墨西哥、澳大利亚、英国外贸集装箱航线开通后的第五条新国际航线。"
-    },
-    {
-      "id": "8ad5f5688b48b59e",
-      "title": "Four Seasons singer Frankie Valli dies aged 92",
-      "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "世界要闻",
-      "published_at": "2026-12-21T21:26:08+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You."
-    },
-    {
-      "id": "339251766dec0dc5",
-      "title": "European investigators to help Serbia establish cause of deadly explosion",
-      "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "世界要闻",
-      "published_at": "2026-12-21T21:08:30+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe."
-    },
-    {
-      "id": "3dab71cd59219e47",
-      "title": "Aliens and Terminator actor Lance Henriksen dies at 86",
-      "url": "https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "世界要闻",
-      "published_at": "2026-12-21T21:01:36+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": "The US actor also starred in Steven Spielberg's Close Encounters of the Third Kind in 1977."
-    },
-    {
-      "id": "bac79b4b358c3e72",
-      "title": "阿联酋发生卡车与客车相撞事故致12人死亡",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752528.shtml",
-      "source": "中新网国际",
-      "category": "世界要闻",
-      "published_at": "2026-12-21T21:00:42+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": "中新社北京12月21日电 阿布扎比消息：阿联酋沙迦警方说，当地时间21日凌晨，沙迦境内发生一起卡车与客车相撞事故，造成12人死亡、31人受伤，其中11人伤势严重。"
-    },
-    {
-      "id": "d9a91cd43c159732",
-      "title": "浙江义乌“羊商品”走俏海内外",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752526.shtml",
-      "source": "中新网财经",
-      "category": "中国财经",
-      "published_at": "2026-12-21T20:59:32+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": "中新社浙江义乌12月21日电 (董易鑫)随着2027年羊年春节临近，位于浙江义乌的全球数贸中心近日上新了许多“羊商品”，受到海内外消费者青睐。"
-    },
-    {
-      "id": "8ce9dd0129dc4be5",
-      "title": "（经济观察）一副49克AI眼镜背后：中国民营科技企业探索AI新入口",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752523.shtml",
-      "source": "中新网财经",
-      "category": "中国财经",
-      "published_at": "2026-12-21T20:58:00+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": "中新社北京12月21日电 (记者 庞无忌)12月在迪拜举行的2026年海湾信息技术展(GITEX Global 2026)上，当一名当地参观者戴上一副重49克的Rokid(灵伴科技)AI眼镜，镜片上随即从右向左浮现出阿拉伯语实时翻译。借此，这家来自杭州的民营科技企业，宣布进入中东市场，补齐其全球化布局的“最后一块拼图”。"
-    },
-    {
-      "id": "4431356d55b4d904",
-      "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
-      "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "世界要闻",
-      "published_at": "2026-12-21T20:47:35+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": "San Vicente has been hit by flash floods as torrential rains associated with El Niño cause rivers to overflow."
-    },
-    {
-      "id": "1e5392d13da3e606",
-      "title": "When Frankie Valli was awarded a star on Hollywood Walk of Fame",
-      "url": "https://www.bbc.co.uk/news/videos/ckn887pp9090o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "世界要闻",
-      "published_at": "2026-12-21T20:31:25+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": "In 2024, he was awarded a star on the Hollywood Walk of Fame for his work as the frontman for the band the Four Seasons."
-    },
-    {
-      "id": "d619b2ce32909553",
-      "title": "One Piece, Naruto and Bleach creators reveal updates at Jump Festa 2027",
-      "url": "https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "世界要闻",
-      "published_at": "2026-12-21T20:15:31+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": "The \"big three\" of Japanese comics and animation lead announcements at the fan convention."
-    },
-    {
-      "id": "6f1936ae09bd995d",
-      "title": "中金公司成功举办“固本·拓新”2027年度投资策略会",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752513.shtml",
-      "source": "中新网财经",
-      "category": "中国财经",
-      "published_at": "2026-12-21T20:09:31+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": "12月16日至18日，中金公司2027年度投资策略会在西安成功举办。本次会议以“固本·拓新”为主题，中金公司研究团队携手海内外知名投资机构及行业领军企业代表齐聚一堂，通过第一天全体大会和后续两天七场行业分会，围绕市场关注的科技、消费、智造、新能源、金融、新应用、周期等主题开展深入交流。本次会议共吸引约4000人报名参会。"
-    },
-    {
-      "id": "72b0a1f68546fb7f",
-      "title": "法国外长巴罗进入加沙地带",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752514.shtml",
-      "source": "中新网国际",
-      "category": "世界要闻",
-      "published_at": "2026-12-21T19:57:44+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": "中新网12月21日电 据外媒报道，法国外长巴罗当地时间21日在社交媒体上发文称，他当天进入了加沙地带。"
-    },
-    {
-      "id": "a87c3a95a0141413",
-      "title": "首届西北地区科技创新协同发展联席会议在银川举办",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752496.shtml",
-      "source": "中新网财经",
-      "category": "中国财经",
-      "published_at": "2026-12-21T19:43:52+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": "中新网银川12月21日电 (记者 李佩珊)12月21日，首届西北地区科技创新协同发展联席会议暨陕宁科技合作推进会在银川召开。这是西北地区首次通过联席会议形式搭建常态化科创协商平台，重点推动建立西北科技资源开放共享、陕宁科技合作项目协同支持等机制，聚力破除跨区域创新壁垒，共同谋划“十五五”时期西北地区科技创新协同发展的务实举措。"
-    },
-    {
-      "id": "674dc25c44f4b3fd",
-      "title": "安徽全力守住农民“种粮卖得出”底线",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752498.shtml",
-      "source": "中新网财经",
-      "category": "中国财经",
-      "published_at": "2026-12-21T19:42:13+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": "中新网合肥12月21日电 (记者 储玮玮)记者21日从安徽省人民政府新闻发布会上获悉，截至目前，该省纳入统计的秋粮企业收购秋粮690.88万吨，其中市场化收购占比达80.48%。安徽统筹市场化收购与政策性收储，全力守住农民“种粮卖得出”底线。"
-    },
-    {
-      "id": "e4c55b855e7c89ef",
-      "title": "圣诞订单旺 今年前11个月河源巧克力出口逾5亿元",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752468.shtml",
-      "source": "中新网财经",
-      "category": "中国财经",
-      "published_at": "2026-12-21T19:40:15+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": "中新网河源12月21日电 (张璐 邓俏俏)圣诞节、元旦临近，节日消费市场升温，河源巧克力迎来出口高峰。近日，河源一家包装制品有限公司(简称“公司”)的包装车间里，一盒盒巧克力成品码放整齐，质检人员逐箱核对标签标识和批次信息。车间外的装货区，工人们正将一批巧克力打包装车，经广州海关所属河源海关(简称“河源海关”)检验合格后发往马来西亚。"
-    },
-    {
-      "id": "c43347179ba6fda5",
-      "title": "新年临近 哈萨克斯坦多措并举稳定食品价格",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752499.shtml",
-      "source": "中新网国际",
-      "category": "世界要闻",
-      "published_at": "2026-12-21T18:52:08+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": "中新网阿斯塔纳12月21日电 (记者 单璐)据哈通社21日消息，随着新年临近，哈萨克斯坦政府正采取多项措施，保障食品市场供应，稳定节前食品价格。"
-    },
-    {
-      "id": "ba662df33806c1a7",
-      "title": "韩国国防部：韩美双方从未讨论驻韩美军撤离或裁员",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752488.shtml",
-      "source": "中新网国际",
-      "category": "世界要闻",
-      "published_at": "2026-12-21T18:48:50+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": "中新网首尔12月21日电 (记者 金旭)韩国国防部当地时间21日表示，在近期韩国和美国防务部门举行的定期和非定期磋商中，均未讨论驻韩美军撤离或裁员等事宜。"
-    },
-    {
-      "id": "d781f7b5ba46c6fb",
-      "title": "Twelve killed after lorry hits bus on highway in UAE's Sharjah",
-      "url": "https://www.bbc.co.uk/news/articles/cq8eerjjzwrlo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "世界要闻",
-      "published_at": "2026-12-21T18:43:28+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": "It is the third road accident resulting in multiple casualties in the UAE in six weeks."
-    },
-    {
-      "id": "6618b7d7d76ae5cb",
-      "title": "韩国12月前20天出口额创历史同期新高",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752417.shtml",
-      "source": "中新网国际",
-      "category": "世界要闻",
-      "published_at": "2026-12-21T17:51:17+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": "中新网首尔12月21日电 (金旭 陈艺玲)韩国关税厅当地时间21日发布相关数据显示，12月1日至20日，韩国出口额达789亿美元(约合人民币5291亿元)，同比增长83.5%，刷新历年同期最高纪录。"
-    },
-    {
-      "id": "86bdad8d451e764f",
-      "title": "外媒：塞尔维亚前总理武切维奇被捕",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752442.shtml",
-      "source": "中新网国际",
-      "category": "世界要闻",
-      "published_at": "2026-12-21T17:47:54+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": "中新网12月21日电 综合外媒报道，塞尔维亚诺维萨德高级公共检察官办公室21日通报称，塞尔维亚前总理、塞尔维亚前进党副主席武切维奇等9人因涉嫌滥用职权、以权谋私、洗钱及逃税等被捕。"
-    },
-    {
-      "id": "c6dcc552771270a9",
-      "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
-      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "世界要闻",
-      "published_at": "2026-12-21T17:41:29+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage."
-    },
-    {
-      "id": "cda59aa5513af239",
-      "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
-      "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "世界要闻",
-      "published_at": "2026-12-21T17:28:34+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London."
-    },
-    {
-      "id": "9a1ee91af34e856e",
-      "title": "日本布局太平洋纵深岛屿暗藏何种图谋？",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752399.shtml",
-      "source": "中新网国际",
-      "category": "世界要闻",
-      "published_at": "2026-12-21T17:14:34+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": "闪评 | 日本布局太平洋纵深岛屿暗藏何种图谋？"
-    },
-    {
-      "id": "ee7673e79456940e",
-      "title": "记者手记丨从“中国游”到“中国购”——韩国人的消费新选项",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752396.shtml",
-      "source": "中新网国际",
-      "category": "世界要闻",
-      "published_at": "2026-12-21T17:10:52+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": "新华社首尔12月21日电 记者手记｜从“中国游”到“中国购”——韩国人的消费新选项"
-    },
-    {
-      "id": "5da98d105f4f3ce2",
-      "title": "英媒：AI赋能中国污水处理技术快速发展",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752394.shtml",
-      "source": "中新网国际",
-      "category": "世界要闻",
-      "published_at": "2026-12-21T17:05:56+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": "全球媒体聚焦 | 英媒：AI赋能中国污水处理技术快速发展"
-    },
-    {
-      "id": "f95d0bb8bbcbc03b",
-      "title": "纽约再发暴力抢劫：一华裔外卖员遭多名蒙面男子围殴，摩托车被抢",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752422.shtml",
-      "source": "中新网国际",
-      "category": "世界要闻",
-      "published_at": "2026-12-21T16:49:17+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": "中新网12月21日电 综合报道，当地时间12月18日，美国纽约布鲁克林第八大道华人社区发生一起暴力抢劫案。一名华裔外卖员在路上遭多名蒙面男子围堵殴打，其送餐用的摩托车也被抢走。事发后该辖区市议员庄文怡呼吁受害人尽快和她的办公室联系，以便提供协助。"
-    },
-    {
-      "id": "da1b76bcc0a951e3",
-      "title": "世界银行上调2026年中国经济增速预期",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752401.shtml",
-      "source": "中新网国际",
-      "category": "世界要闻",
-      "published_at": "2026-12-21T16:37:54+08:00",
-      "fetched_at": "2026-12-22T05:00:38+08:00",
-      "summary": "中新网12月21日电 世界银行12月21日发布题为“弥合差距，提振需求”的最新一期中国经济简报。报告预计2026年中国经济增速有望达到4.5%，相较于今年7月发布的上一期简报，增速预期上调0.1个百分点。"
     }
   ],
   "sources": [
@@ -1209,7 +1209,7 @@
       "name": "财联社",
       "url": "https://newsnow.busiyi.world/api/s?id=cls-telegraph",
       "via": "NewsNow",
-      "checked_at": "2026-12-22T05:00:38+08:00",
+      "checked_at": "2026-12-22T10:22:51+08:00",
       "status": "ok",
       "count": 30,
       "excluded_unknown_time": 0
@@ -1218,7 +1218,7 @@
       "name": "华尔街见闻",
       "url": "https://newsnow.busiyi.world/api/s?id=wallstreetcn-quick",
       "via": "NewsNow",
-      "checked_at": "2026-12-22T05:00:38+08:00",
+      "checked_at": "2026-12-22T10:22:51+08:00",
       "status": "ok",
       "count": 30,
       "excluded_unknown_time": 0
@@ -1227,16 +1227,16 @@
       "name": "金十数据",
       "url": "https://newsnow.busiyi.world/api/s?id=jin10",
       "via": "NewsNow",
-      "checked_at": "2026-12-22T05:00:38+08:00",
-      "status": "error",
-      "count": 0,
-      "error": "HTTPError"
+      "checked_at": "2026-12-22T10:22:51+08:00",
+      "status": "ok",
+      "count": 28,
+      "excluded_unknown_time": 0
     },
     {
       "name": "中新网财经",
       "url": "https://www.chinanews.com.cn/rss/finance.xml",
       "via": "官方 RSS",
-      "checked_at": "2026-12-22T05:00:38+08:00",
+      "checked_at": "2026-12-22T10:22:51+08:00",
       "status": "ok",
       "count": 30,
       "excluded_unknown_time": 0
@@ -1245,7 +1245,7 @@
       "name": "中新网国际",
       "url": "https://www.chinanews.com.cn/rss/world.xml",
       "via": "官方 RSS",
-      "checked_at": "2026-12-22T05:00:38+08:00",
+      "checked_at": "2026-12-22T10:22:51+08:00",
       "status": "ok",
       "count": 30,
       "excluded_unknown_time": 0
@@ -1254,7 +1254,7 @@
       "name": "BBC World",
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "via": "官方 RSS",
-      "checked_at": "2026-12-22T05:00:38+08:00",
+      "checked_at": "2026-12-22T10:22:51+08:00",
       "status": "ok",
       "count": 28,
       "excluded_unknown_time": 0
@@ -1267,12 +1267,12 @@
       "unit": "点",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/000001.SS/",
-      "checked_at": "2026-12-22T05:00:38+08:00",
+      "checked_at": "2026-12-22T10:22:51+08:00",
       "status": "ok",
-      "price": 3624.261,
-      "change_pct": 0.12489874349599361,
+      "price": 3621.1628,
+      "change_pct": -0.08548463644898474,
       "currency": "CNY",
-      "quoted_at": "2026-12-21T15:00:34+08:00",
+      "quoted_at": "2026-12-22T10:07:50+08:00",
       "history": [
         {
           "time": "2026-11-23T09:30:00+08:00",
@@ -1353,9 +1353,17 @@
         {
           "time": "2026-12-18T09:30:00+08:00",
           "close": 3619.739990234375
+        },
+        {
+          "time": "2026-12-21T09:30:00+08:00",
+          "close": 3624.260986328125
+        },
+        {
+          "time": "2026-12-22T09:30:00+08:00",
+          "close": 3621.162841796875
         }
       ],
-      "five_day_pct": -0.2291470406614149,
+      "five_day_pct": -0.17645904815976055,
       "note": "延迟报价；非交易时段为最近报价。"
     },
     {
@@ -1364,12 +1372,12 @@
       "unit": "点",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EHSI/",
-      "checked_at": "2026-12-22T05:00:38+08:00",
+      "checked_at": "2026-12-22T10:22:51+08:00",
       "status": "ok",
-      "price": 22214.8,
-      "change_pct": 0.9458934625556914,
+      "price": 22293.23,
+      "change_pct": 0.35304939045952555,
       "currency": "HKD",
-      "quoted_at": "2026-12-21T16:08:26+08:00",
+      "quoted_at": "2026-12-22T10:07:50+08:00",
       "history": [
         {
           "time": "2026-11-23T09:30:00+08:00",
@@ -1450,9 +1458,17 @@
         {
           "time": "2026-12-18T09:30:00+08:00",
           "close": 22006.640625
+        },
+        {
+          "time": "2026-12-21T09:30:00+08:00",
+          "close": 22214.80078125
+        },
+        {
+          "time": "2026-12-22T09:30:00+08:00",
+          "close": 22293.23046875
         }
       ],
-      "five_day_pct": -0.526451716271914,
+      "five_day_pct": 0.7541711773358495,
       "note": "延迟报价；非交易时段为最近报价。"
     },
     {
@@ -1461,12 +1477,12 @@
       "unit": "点",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/%5EIXIC/",
-      "checked_at": "2026-12-22T05:00:38+08:00",
+      "checked_at": "2026-12-22T10:22:51+08:00",
       "status": "ok",
-      "price": 25014.348,
-      "change_pct": 0.5069407007028737,
+      "price": 25017.283,
+      "change_pct": 0.5187334474479055,
       "currency": "USD",
-      "quoted_at": "2026-12-22T04:57:24+08:00",
+      "quoted_at": "2026-12-22T06:15:59+08:00",
       "history": [
         {
           "time": "2026-11-23T22:30:00+08:00",
@@ -1546,10 +1562,10 @@
         },
         {
           "time": "2026-12-21T22:30:00+08:00",
-          "close": 25014.34765625
+          "close": 25017.283203125
         }
       ],
-      "five_day_pct": 7.317415133801686,
+      "five_day_pct": 7.33000697163082,
       "note": "延迟报价；非交易时段为最近报价。"
     },
     {
@@ -1558,12 +1574,12 @@
       "unit": "美元/盎司",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/GC%3DF/",
-      "checked_at": "2026-12-22T05:00:38+08:00",
+      "checked_at": "2026-12-22T10:22:51+08:00",
       "status": "ok",
-      "price": 3633.5,
-      "change_pct": -1.207208013340877,
+      "price": 3630.0,
+      "change_pct": -1.3023710164930202,
       "currency": "USD",
-      "quoted_at": "2026-12-22T04:47:23+08:00",
+      "quoted_at": "2026-12-22T10:12:39+08:00",
       "history": [
         {
           "time": "2026-11-23T13:00:00+08:00",
@@ -1642,11 +1658,11 @@
           "close": 3677.89990234375
         },
         {
-          "time": "2026-12-21T13:00:00+08:00",
-          "close": 3633.5
+          "time": "2026-12-22T10:12:39+08:00",
+          "close": 3630.0
         }
       ],
-      "five_day_pct": -1.5204926325724677,
+      "five_day_pct": -1.6153538616315077,
       "note": "延迟报价；非交易时段为最近报价。期货为供应商连续近月口径，换月可能影响走势。"
     },
     {
@@ -1655,12 +1671,12 @@
       "unit": "美元/盎司",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/SI%3DF/",
-      "checked_at": "2026-12-22T05:00:38+08:00",
+      "checked_at": "2026-12-22T10:22:51+08:00",
       "status": "ok",
-      "price": 42.18,
-      "change_pct": -1.3240967669132075,
+      "price": 42.345,
+      "change_pct": -0.9380957229715436,
       "currency": "USD",
-      "quoted_at": "2026-12-22T04:47:10+08:00",
+      "quoted_at": "2026-12-22T10:12:31+08:00",
       "history": [
         {
           "time": "2026-11-23T13:00:00+08:00",
@@ -1739,11 +1755,11 @@
           "close": 42.74599838256836
         },
         {
-          "time": "2026-12-21T13:00:00+08:00",
-          "close": 42.18000030517578
+          "time": "2026-12-22T10:12:31+08:00",
+          "close": 42.345001220703125
         }
       ],
-      "five_day_pct": 1.0783620002396965,
+      "five_day_pct": 1.4737609981068989,
       "note": "延迟报价；非交易时段为最近报价。期货为供应商连续近月口径，换月可能影响走势。"
     },
     {
@@ -1752,12 +1768,12 @@
       "unit": "美元/桶",
       "source": "Yahoo Finance",
       "url": "https://finance.yahoo.com/quote/CL%3DF/",
-      "checked_at": "2026-12-22T05:00:38+08:00",
+      "checked_at": "2026-12-22T10:22:51+08:00",
       "status": "ok",
-      "price": 81.7,
-      "change_pct": 0.5538461538461492,
+      "price": 81.41,
+      "change_pct": 0.19692307692307232,
       "currency": "USD",
-      "quoted_at": "2026-12-22T04:47:22+08:00",
+      "quoted_at": "2026-12-22T10:12:43+08:00",
       "history": [
         {
           "time": "2026-11-23T13:00:00+08:00",
@@ -1836,11 +1852,11 @@
           "close": 81.25
         },
         {
-          "time": "2026-12-21T13:00:00+08:00",
-          "close": 81.69999694824219
+          "time": "2026-12-22T10:12:43+08:00",
+          "close": 81.41000366210938
         }
       ],
-      "five_day_pct": 5.392161426657482,
+      "five_day_pct": 5.018064403233602,
       "note": "延迟报价；非交易时段为最近报价。期货为供应商连续近月口径，换月可能影响走势。"
     }
   ],
